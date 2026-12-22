@@ -53,7 +53,7 @@ python3 -m http.server 8000
 
 | Series | Titles | Where to buy |
 |---|---|---|
-| The Korean Master Series (Books 1–5 + Special Edition) | 6 | Gumroad (Books 1–4 + Special Edition live; Book 5 coming soon); Amazon KDP paperbacks coming soon |
+| The Korean Master Series (Books 1–5 + Special Edition) | 6 | Gumroad (Books 1–5 + Special Edition live); Amazon KDP paperbacks coming soon |
 | World Landmarks Coloring Books (Vol. 1–5 + Vol. 1–3 Bundle) | 6 | Gumroad (Vol. 1–4 + Bundle live; Vol. 5 coming soon); Amazon KDP (Vol. 1 & 2 live) |
 | Cozy Paws Coloring Book | 1 | Amazon KDP live · Gumroad PDF live |
 | Brain Boost Puzzle Book | 1 | Amazon KDP live · Gumroad PDF live |
