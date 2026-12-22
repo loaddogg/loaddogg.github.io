@@ -1,0 +1,490 @@
+/* Color the World Studio — homepage interactions
+   - Language toggle (EN / 한국어 / ES) for nav, headings and key UI copy
+   - Catalog category filter tabs
+   - Mobile navigation + header scroll state
+   - Gentle reveal animation (honours prefers-reduced-motion)
+*/
+(function () {
+  'use strict';
+
+  document.body.classList.remove('no-js');
+
+  /* ------------------------------------------------------------------ i18n */
+  var I18N = {
+    ko: {
+      'doc.title': '컬러 더 월드 스튜디오 — S. C. Shin의 책 · 코리안 마스터 시리즈, 컬러링·퍼즐북',
+      'doc.desc': 'S. C. Shin(컬러 더 월드 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 6곳.',
+
+      'nav.series': '코리안 시리즈',
+      'nav.kdp': '아마존 도서',
+      'nav.books': '전체 도서',
+      'nav.audio': '무료 오디오 허브',
+      'nav.about': '소개',
+
+      'hero.eyebrow': '공식 책 카탈로그',
+      'hero.tagline': '한국인 작가가 직접 쓴 한국어 학습서, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북',
+      'hero.cta1': '코리안 시리즈 보기',
+      'hero.cta2': '전체 도서 둘러보기',
+      'hero.cta3': '무료 오디오 허브',
+      'hero.stat1': '더 코리안 마스터 시리즈 완결 권수',
+      'hero.stat2': '검로드에서 판매 중인 도서',
+      'hero.stat3': '아마존 KDP 페이퍼백 출간 도서',
+      'hero.stat4': '무료 오디오 트랙 · 허브 6곳',
+
+      'km.eyebrow': '대표 시리즈',
+      'km.title': '더 코리안 마스터 시리즈',
+      'km.lead': '완결 6권 — 차례로 이어지는 5권과 Travel & Food 스페셜 에디션. 모든 책은 인쇄용 워크북 PDF이며, 권마다 전용 무료 오디오 허브가 있습니다.',
+
+      'path.read': '읽기', 'path.read.m': '14일 · Book 1',
+      'path.speak': '말하기', 'path.speak.m': '21일 · Book 2',
+      'path.write': '쓰기', 'path.write.m': '21일 · Book 3',
+      'path.listen': '듣기', 'path.listen.m': '21일 · Book 4',
+      'path.grammar': '문법 & 독해', 'path.grammar.m': '21일 · Book 5',
+      'path.travel': '여행 & 음식', 'path.travel.m': '스페셜 에디션 · 14일',
+
+      'km.b1': '1권', 'km.b1.edition': '딥 네이비 에디션',
+      'km.b1.f1': '176쪽 · 8.5 × 11 in · 인쇄용 PDF',
+      'km.b1.f2': '오디오 120트랙 · 플래시카드 96장 · 로마자 없는 읽기 도전',
+      'km.b2': '2권', 'km.b2.edition': '딥 버건디 에디션',
+      'km.b2.f1': '180쪽 · 8.5 × 11 in · 인쇄용 PDF',
+      'km.b2.f2': '오디오 150트랙 · 문법 패턴 7개 · 실전 대화 10개',
+      'km.b3': '3권', 'km.b3.edition': '포레스트 그린 에디션',
+      'km.b3.f1': '180쪽 · 8.5 × 11 in · 인쇄용 PDF',
+      'km.b3.f2': '오디오 100트랙 · 원고지 10장 · 포켓 카드 60장',
+      'km.b4': '4권', 'km.b4.edition': '로열 플럼 에디션',
+      'km.b4.f1': '180쪽 · 8.5 × 11 in · 인쇄용 PDF',
+      'km.b4.f2': '오디오 150트랙 · 받아쓰기 시트 · 포켓 카드 60장',
+      'km.b5': '5권', 'km.b5.edition': '웜 테라코타 에디션',
+      'km.b5.f1': '180쪽 · 8.5 × 11 in · 인쇄용 PDF',
+      'km.b5.f2': '오디오 120트랙 · 핵심 단어 500개 · 짧은 이야기 7편',
+      'km.se': '스페셜 에디션', 'km.se.edition': '딥 틸 에디션',
+      'km.se.f1': '160쪽 · 8.5 × 11 in · 인쇄용 PDF',
+      'km.se.f2': '오디오 120트랙 · 꼭 쓰는 표현 70개 · 포켓 카드 96장',
+
+      'offer.gumroad': '검로드 · PDF',
+      'offer.kdp': '아마존 KDP · 페이퍼백',
+      'tag.live': '판매 중',
+      'tag.soon': '출간 예정',
+      'tag.dec27': '12월 27일 출간',
+
+      'btn.buyGumroad': '검로드에서 구매',
+      'btn.audioHub': '무료 오디오 허브',
+      'btn.audioHubLive': '무료 오디오 허브 · 오픈',
+      'btn.comingSoon': '출간 예정',
+      'btn.viewAmazon': '아마존에서 보기',
+      'btn.gumroadPdf': '검로드 PDF · $6.90',
+      'btn.gumroadPdf590': '검로드 PDF · $5.90',
+      'btn.gumroad': '검로드 ↗',
+      'btn.amazon': '아마존 ↗',
+      'btn.audioHubShort': '오디오 허브 ↗',
+      'btn.audioHubLiveShort': '오디오 허브 · 오픈 ↗',
+      'btn.openHub': '오디오 허브 열기',
+
+      'kdp.eyebrow': '지금 만나보세요',
+      'kdp.title': '아마존 KDP 출간 도서',
+      'kdp.lead': '4권이 아마존 페이퍼백으로 출간되어 있습니다. 검로드의 인쇄용 PDF판과 함께 활용해 보세요.',
+      'kdp.cozy.kicker': '컬러링북',
+      'kdp.cozy.meta': '강아지·고양이 컬러링 45장 · 페이퍼백 & 인쇄용 PDF',
+      'kdp.asia.kicker': '세계 랜드마크 · Vol. 1',
+      'kdp.asia.meta': '랜드마크 45곳 · 19개국 · 페이퍼백 & 인쇄용 PDF',
+      'kdp.bb.kicker': '퍼즐북',
+      'kdp.bb.meta': '112쪽 · 큰글씨 퍼즐 80개 · 페이퍼백 & 인쇄용 PDF',
+      'kdp.eu.kicker': '세계 랜드마크 · Vol. 2',
+      'kdp.eu.meta': '랜드마크 45곳 · 25개국 · 페이퍼백 & 인쇄용 PDF',
+
+      'catalog.eyebrow': '전체 카탈로그',
+      'catalog.title': '스튜디오의 모든 책',
+      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 21종.',
+      'filter.all': '전체',
+      'filter.km': '코리안 마스터 시리즈',
+      'filter.coloring': '컬러링북',
+      'filter.puzzle': '퍼즐북',
+      'filter.kculture': 'K-컬처 워크북',
+
+      'cat.km1.kicker': '더 코리안 마스터 시리즈 · Book 1',
+      'cat.km1.meta': '176쪽 · 오디오 120트랙 · 플래시카드 96장',
+      'cat.km1.price': '검로드 $8.90 · KDP 페이퍼백 12월 27일',
+      'cat.km2.kicker': '더 코리안 마스터 시리즈 · Book 2',
+      'cat.km2.meta': '180쪽 · 오디오 150트랙 · 핵심 단어 300개',
+      'cat.km2.price': '검로드 $8.90 · KDP 페이퍼백 출간 예정',
+      'cat.km3.kicker': '더 코리안 마스터 시리즈 · Book 3',
+      'cat.km3.meta': '180쪽 · 오디오 100트랙 · 포켓 카드 60장',
+      'cat.km3.price': '검로드 $8.90 · KDP 페이퍼백 출간 예정',
+      'cat.km4.kicker': '더 코리안 마스터 시리즈 · Book 4',
+      'cat.km4.meta': '180쪽 · 오디오 150트랙 · 받아쓰기 시트',
+      'cat.km4.price': '검로드 $8.90 · KDP 페이퍼백 출간 예정',
+      'cat.km5.kicker': '더 코리안 마스터 시리즈 · Book 5',
+      'cat.km5.meta': '180쪽 · 오디오 120트랙 · 핵심 단어 500개 · 짧은 이야기 7편',
+      'cat.km5.price': 'KDP $13.99 · 검로드 $8.90 · 출간 예정',
+      'cat.kme.kicker': '더 코리안 마스터 시리즈 · 스페셜 에디션',
+      'cat.kme.meta': '160쪽 · 오디오 120트랙 · 꼭 쓰는 표현 70개',
+      'cat.kme.price': '검로드 $8.90 · KDP 페이퍼백 출간 예정',
+
+      'cat.lm1.kicker': '세계 랜드마크 컬러링북 · Vol. 1',
+      'cat.lm1.meta': '랜드마크 45곳 · 19개국 · A4 PDF + 아이패드 PNG',
+      'cat.lm1.price': '검로드 $6.90 · 아마존 페이퍼백 $9.99',
+      'cat.lm2.kicker': '세계 랜드마크 컬러링북 · Vol. 2',
+      'cat.lm2.meta': '랜드마크 45곳 · 25개국 · A4 PDF + 아이패드 PNG',
+      'cat.lm2.price': '검로드 $6.90 · 아마존 페이퍼백 $9.99',
+      'cat.lm3.kicker': '세계 랜드마크 컬러링북 · Vol. 3',
+      'cat.lm3.meta': '랜드마크 45곳 · 19개 국가·지역 · A4 PDF + 아이패드 PNG',
+      'cat.lm3.price': '검로드 $6.90 · KDP 페이퍼백 출간 예정',
+      'cat.lm4.kicker': '세계 랜드마크 컬러링북 · Vol. 4',
+      'cat.lm4.meta': '랜드마크 45곳 · 27개국 · A4 PDF + 아이패드 PNG',
+      'cat.lm4.price': '검로드 $6.90 · KDP 페이퍼백 출간 예정',
+      'cat.lm5.kicker': '세계 랜드마크 컬러링북 · Vol. 5',
+      'cat.lm5.meta': '랜드마크 45곳 · 18개 국가·지역 · 인쇄용 PDF + 아이패드 PNG',
+      'cat.lm5.price': '출간 예정',
+      'cat.bundle.kicker': '세계 랜드마크 컬러링북 · 번들',
+      'cat.bundle.meta': 'Vol. 1–3 · 랜드마크 135곳 · 63개국 · PDF 3종 + PNG 3종',
+      'cat.bundle.price': '검로드 $14.90 · 3권 합본 28% 할인',
+      'cat.cozy.kicker': '코지 컬러링북',
+      'cat.cozy.meta': '강아지·고양이 컬러링 45장 · A4 PDF + 아이패드 PNG',
+      'cat.cozy.price': '검로드 $6.90 · 아마존 페이퍼백 $9.99',
+
+      'cat.bb.kicker': '더 버라이어티 퍼즐 시리즈',
+      'cat.bb.meta': '112쪽 · 큰글씨 퍼즐 80개: 스도쿠 30, 낱말 찾기 30, 미로 20',
+      'cat.bb.price': '검로드 $5.90 · 아마존 페이퍼백 $9.99',
+      'cat.golf.kicker': '큰글씨 퍼즐북',
+      'cat.golf.meta': '132쪽 · 퍼즐 150개: 낱말 찾기 65, 스도쿠 20, 미로 15, 골프 상식 50',
+      'cat.golf.price': '검로드 $7.90 · KDP 페이퍼백 12월 27일',
+
+      'cat.kpop.kicker': 'K-컬처 활동 & 한글 따라쓰기 · Vol. 1',
+      'cat.kpop.meta': '120쪽 · 6개 챕터 · 따라 쓰는 한국어 단어 108개 · 정답 수록',
+      'cat.kpop.price': '검로드 $6.90 · KDP 페이퍼백 출간 예정',
+      'cat.kfood.kicker': 'K-컬처 활동 & 한글 따라쓰기 · Vol. 2',
+      'cat.kfood.meta': '120쪽 · 6개 챕터 · 따라 쓰는 한국어 단어 108개 · 정답 수록',
+      'cat.kfood.price': '검로드 $6.90 · KDP 페이퍼백 출간 예정',
+      'cat.kdrama.kicker': 'K-컬처 활동 & 한글 따라쓰기 · Vol. 3',
+      'cat.kdrama.meta': '120쪽 · 6개 챕터 · 따라 쓰는 한국어 단어 108개 · 정답 수록',
+      'cat.kdrama.price': '검로드 $6.90 · KDP 페이퍼백 출간 예정',
+      'cat.kbeauty.kicker': 'K-컬처 활동 & 한글 따라쓰기 · Vol. 4',
+      'cat.kbeauty.meta': '120쪽 · 6개 챕터 · 따라 쓰는 한국어 단어 108개 · 정답 수록',
+      'cat.kbeauty.price': '검로드 $6.90 · KDP 페이퍼백 출간 예정',
+      'cat.kculture.kicker': 'K-컬처 활동 & 한글 따라쓰기 · Vol. 5',
+      'cat.kculture.meta': '120쪽 · 6개 챕터 · 따라 쓰는 한국어 단어 108개 · 정답 수록',
+      'cat.kculture.price': '검로드 $6.90 · KDP 페이퍼백 출간 예정',
+      'cat.kct.kicker': 'K-컬처 활동 & 한글 따라쓰기 · Vol. 6',
+      'cat.kct.meta': '120쪽 · 6개 챕터 · 따라 쓰는 한국어 단어 108개 · 정답 수록',
+      'cat.kct.price': '검로드 $6.90 · KDP 페이퍼백 출간 예정',
+
+      'audio.eyebrow': '무료로 듣기',
+      'audio.title': '무료 오디오 허브',
+      'audio.lead': '더 코리안 마스터 시리즈의 모든 책에 전용 무료 오디오 허브가 있습니다 — 총 760트랙을 휴대폰이나 컴퓨터에서 바로 재생하세요. 구매 없이도 들을 수 있습니다.',
+      'hub.b1.k': 'Book 1 · 오디오 허브',
+      'hub.b1.m': '120트랙 · 글자, 핵심 단어 & 표현',
+      'hub.b2.k': 'Book 2 · 오디오 허브',
+      'hub.b2.m': '150트랙 · 단어, 조사, 문형 & 대화',
+      'hub.b3.k': 'Book 3 · 오디오 허브',
+      'hub.b3.m': '100트랙 · 쓰기를 위한 모범 단어 & 문장',
+      'hub.b4.k': 'Book 4 · 오디오 허브',
+      'hub.b4.m': '150트랙 · 최소 대립쌍, 받아쓰기 & 섀도잉',
+      'hub.b5.k': 'Book 5 · 오디오 허브 · 오픈',
+      'hub.b5.m': '120트랙 · 문법 예문, 단어 & 짧은 이야기',
+      'hub.se.k': '스페셜 에디션 · 오디오 허브',
+      'hub.se.m': '120트랙 · 꼭 쓰는 표현 & 여행 대화',
+
+      'about.eyebrow': '작가와 스튜디오',
+      'about.title': 'S. C. Shin · 컬러 더 월드 스튜디오',
+      'about.p1': 'S. C. Shin은 한국의 독립 스튜디오 컬러 더 월드 스튜디오의 작가이자 대표입니다. 굵고 쉬운 컬러링북, 세계 랜드마크 컬러링북, K-컬처 활동 워크북, 한국어 학습서를 만듭니다.',
+      'about.p2': '한국인 작가로서 S. C. Shin은 더 코리안 마스터 시리즈의 모든 로마자 표기와 발음 힌트를 표준 한국어 발음 엔진으로 검증합니다. 스튜디오의 책은 조용하고 화면 없는 휴식을 위해 만들었습니다 — 깔끔한 선, 넉넉한 여백, 그리고 페이지마다 떠나는 작은 세계 여행: 세계 랜드마크 컬러링북 시리즈의 45개 랜드마크와 코지 포즈의 다정한 강아지·고양이 장면부터 K-Pop, K-Food, K-Drama, K-Beauty, K-Culture, K-Culture Travel 워크북, 그리고 더 코리안 마스터 시리즈 6권까지.',
+      'about.quote': '한국어를 배우고, 세상을 색칠하고, 큰글씨로 퍼즐을 즐기는 조용한 화면 없는 책.',
+      'about.connectTitle': '스튜디오와 연결하기',
+      'about.connectNote': '책이나 다운로드에 대해 궁금한 점이 있으면 스튜디오로 메일을 보내거나 검로드 영수증 메일에 답장해 주세요. 작가에게 바로 전달됩니다.',
+
+      'footer.tagline': '한국인 작가가 쓴 한국어 학습서, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북.'
+    },
+
+    es: {
+      'doc.title': 'Color the World Studio — Libros de S. C. Shin · The Korean Master Series, libros para colorear y de acertijos',
+      'doc.desc': 'Catálogo oficial de Color the World Studio, de S. C. Shin: The Korean Master Series, libros para colorear de monumentos del mundo, libros de acertijos en letra grande y cuadernos de actividades K-Culture, con 6 centros de audio gratis.',
+
+      'nav.series': 'Serie Korean',
+      'nav.kdp': 'En Amazon',
+      'nav.books': 'Todos los libros',
+      'nav.audio': 'Audio gratis',
+      'nav.about': 'Acerca de',
+
+      'hero.eyebrow': 'Catálogo oficial de libros',
+      'hero.tagline': 'Libros de coreano de un autor nativo coreano, libros para colorear de monumentos del mundo y acertijos en letra grande',
+      'hero.cta1': 'Ver la serie Korean',
+      'hero.cta2': 'Ver todos los libros',
+      'hero.cta3': 'Centros de audio gratis',
+      'hero.stat1': 'Volúmenes de The Korean Master Series',
+      'hero.stat2': 'Títulos a la venta en Gumroad',
+      'hero.stat3': 'Libros a la venta en Amazon KDP',
+      'hero.stat4': 'Pistas de audio gratis en 6 centros',
+
+      'km.eyebrow': 'Serie destacada',
+      'km.title': 'The Korean Master Series',
+      'km.lead': 'Seis volúmenes completos — cinco libros progresivos y una Edición Especial de Travel & Food. Cada volumen es un cuaderno imprimible con su propio centro de audio gratuito en línea.',
+
+      'path.read': 'Leer', 'path.read.m': '14 días · Libro 1',
+      'path.speak': 'Hablar', 'path.speak.m': '21 días · Libro 2',
+      'path.write': 'Escribir', 'path.write.m': '21 días · Libro 3',
+      'path.listen': 'Escuchar', 'path.listen.m': '21 días · Libro 4',
+      'path.grammar': 'Gramática y lectura', 'path.grammar.m': '21 días · Libro 5',
+      'path.travel': 'Viaje y comida', 'path.travel.m': 'Edición Especial · 14 días',
+
+      'km.b1': 'Libro 1', 'km.b1.edition': 'Edición azul marino profundo',
+      'km.b1.f1': '176 páginas · 8.5 × 11 pulg. · PDF imprimible',
+      'km.b1.f2': '120 pistas de audio · 96 tarjetas · reto con 0 % de romanización',
+      'km.b2': 'Libro 2', 'km.b2.edition': 'Edición borgoña profundo',
+      'km.b2.f1': '180 páginas · 8.5 × 11 pulg. · PDF imprimible',
+      'km.b2.f2': '150 pistas de audio · 7 patrones gramaticales · 10 diálogos reales',
+      'km.b3': 'Libro 3', 'km.b3.edition': 'Edición verde bosque',
+      'km.b3.f1': '180 páginas · 8.5 × 11 pulg. · PDF imprimible',
+      'km.b3.f2': '100 pistas de audio · 10 hojas de wongoji · 60 tarjetas de bolsillo',
+      'km.b4': 'Libro 4', 'km.b4.edition': 'Edición ciruela real',
+      'km.b4.f1': '180 páginas · 8.5 × 11 pulg. · PDF imprimible',
+      'km.b4.f2': '150 pistas de audio · hojas de dictado · 60 tarjetas de bolsillo',
+      'km.b5': 'Libro 5', 'km.b5.edition': 'Edición terracota cálido',
+      'km.b5.f1': '180 páginas · 8.5 × 11 pulg. · PDF imprimible',
+      'km.b5.f2': '120 pistas de audio · 500 palabras clave · 7 relatos cortos',
+      'km.se': 'Edición Especial', 'km.se.edition': 'Edición verde azulado profundo',
+      'km.se.f1': '160 páginas · 8.5 × 11 pulg. · PDF imprimible',
+      'km.se.f2': '120 pistas de audio · 70 frases imprescindibles · 96 tarjetas de bolsillo',
+
+      'offer.gumroad': 'Gumroad · PDF',
+      'offer.kdp': 'Amazon KDP · Tapa blanda',
+      'tag.live': 'Disponible',
+      'tag.soon': 'Próximamente',
+      'tag.dec27': 'Sale el 27 de dic.',
+
+      'btn.buyGumroad': 'Comprar en Gumroad',
+      'btn.audioHub': 'Centro de audio gratis',
+      'btn.audioHubLive': 'Centro de audio gratis · disponible',
+      'btn.comingSoon': 'Próximamente',
+      'btn.viewAmazon': 'Ver en Amazon',
+      'btn.gumroadPdf': 'PDF en Gumroad · $6.90',
+      'btn.gumroadPdf590': 'PDF en Gumroad · $5.90',
+      'btn.gumroad': 'Gumroad ↗',
+      'btn.amazon': 'Amazon ↗',
+      'btn.audioHubShort': 'Centro de audio ↗',
+      'btn.audioHubLiveShort': 'Centro de audio · disponible ↗',
+      'btn.openHub': 'Abrir centro de audio',
+
+      'kdp.eyebrow': 'Ya disponible',
+      'kdp.title': 'En venta en Amazon KDP',
+      'kdp.lead': 'Cuatro libros están en venta en tapa blanda en Amazon — combínalos con la edición PDF imprimible en Gumroad.',
+      'kdp.cozy.kicker': 'Libro para colorear',
+      'kdp.cozy.meta': '45 páginas para colorear de perros y gatos · tapa blanda y PDF imprimible',
+      'kdp.asia.kicker': 'Monumentos del mundo · Vol. 1',
+      'kdp.asia.meta': '45 monumentos · 19 países · tapa blanda y PDF imprimible',
+      'kdp.bb.kicker': 'Libro de acertijos',
+      'kdp.bb.meta': '112 páginas · 80 acertijos en letra grande · tapa blanda y PDF imprimible',
+      'kdp.eu.kicker': 'Monumentos del mundo · Vol. 2',
+      'kdp.eu.meta': '45 monumentos · 25 países · tapa blanda y PDF imprimible',
+
+      'catalog.eyebrow': 'Catálogo completo',
+      'catalog.title': 'Todos los libros del estudio',
+      'catalog.lead': 'Filtra por serie para explorar los 21 títulos — cuadernos de coreano, libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
+      'filter.all': 'Todos',
+      'filter.km': 'Serie Korean Master',
+      'filter.coloring': 'Para colorear',
+      'filter.puzzle': 'Acertijos',
+      'filter.kculture': 'Cuadernos K-Culture',
+
+      'cat.km1.kicker': 'The Korean Master Series · Libro 1',
+      'cat.km1.meta': '176 páginas · 120 pistas de audio · 96 tarjetas',
+      'cat.km1.price': '$8.90 en Gumroad · tapa blanda KDP el 27 de dic.',
+      'cat.km2.kicker': 'The Korean Master Series · Libro 2',
+      'cat.km2.meta': '180 páginas · 150 pistas de audio · 300 palabras clave',
+      'cat.km2.price': '$8.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.km3.kicker': 'The Korean Master Series · Libro 3',
+      'cat.km3.meta': '180 páginas · 100 pistas de audio · 60 tarjetas de bolsillo',
+      'cat.km3.price': '$8.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.km4.kicker': 'The Korean Master Series · Libro 4',
+      'cat.km4.meta': '180 páginas · 150 pistas de audio · hojas de dictado',
+      'cat.km4.price': '$8.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.km5.kicker': 'The Korean Master Series · Libro 5',
+      'cat.km5.meta': '180 páginas · 120 pistas de audio · 500 palabras clave · 7 relatos cortos',
+      'cat.km5.price': 'KDP $13.99 · Gumroad $8.90 · Próximamente',
+      'cat.kme.kicker': 'The Korean Master Series · Edición Especial',
+      'cat.kme.meta': '160 páginas · 120 pistas de audio · 70 frases imprescindibles',
+      'cat.kme.price': '$8.90 en Gumroad · tapa blanda KDP próximamente',
+
+      'cat.lm1.kicker': 'World Landmarks Coloring Book · Vol. 1',
+      'cat.lm1.meta': '45 monumentos · 19 países · PDF A4 + PNG para iPad',
+      'cat.lm1.price': '$6.90 en Gumroad · $9.99 en tapa blanda en Amazon',
+      'cat.lm2.kicker': 'World Landmarks Coloring Book · Vol. 2',
+      'cat.lm2.meta': '45 monumentos · 25 países · PDF A4 + PNG para iPad',
+      'cat.lm2.price': '$6.90 en Gumroad · $9.99 en tapa blanda en Amazon',
+      'cat.lm3.kicker': 'World Landmarks Coloring Book · Vol. 3',
+      'cat.lm3.meta': '45 monumentos · 19 países y territorios · PDF A4 + PNG para iPad',
+      'cat.lm3.price': '$6.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.lm4.kicker': 'World Landmarks Coloring Book · Vol. 4',
+      'cat.lm4.meta': '45 monumentos · 27 países · PDF A4 + PNG para iPad',
+      'cat.lm4.price': '$6.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.lm5.kicker': 'World Landmarks Coloring Book · Vol. 5',
+      'cat.lm5.meta': '45 monumentos · 18 países y territorios · PDF imprimible + PNG para iPad',
+      'cat.lm5.price': 'Próximamente',
+      'cat.bundle.kicker': 'World Landmarks Coloring Book · Paquete',
+      'cat.bundle.meta': 'Vol. 1–3 · 135 monumentos · 63 países · 3 PDF + 3 juegos PNG',
+      'cat.bundle.price': '$14.90 en Gumroad · ahorra un 28 % en tres volúmenes',
+      'cat.cozy.kicker': 'Libro para colorear',
+      'cat.cozy.meta': '45 páginas para colorear de perros y gatos · PDF A4 + PNG para iPad',
+      'cat.cozy.price': '$6.90 en Gumroad · $9.99 en tapa blanda en Amazon',
+
+      'cat.bb.kicker': 'The Variety Puzzle Series',
+      'cat.bb.meta': '112 páginas · 80 acertijos en letra grande: 30 sudoku, 30 sopas de letras, 20 laberintos',
+      'cat.bb.price': '$5.90 en Gumroad · $9.99 en tapa blanda en Amazon',
+      'cat.golf.kicker': 'Libro de acertijos en letra grande',
+      'cat.golf.meta': '132 páginas · 150 acertijos: 65 sopas de letras, 20 sudoku, 15 laberintos, 50 de trivia',
+      'cat.golf.price': '$7.90 en Gumroad · tapa blanda KDP el 27 de dic.',
+
+      'cat.kpop.kicker': 'Cuaderno K-Culture · Vol. 1',
+      'cat.kpop.meta': '120 páginas · 6 capítulos · 108 palabras en coreano para calcar · respuestas',
+      'cat.kpop.price': '$6.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.kfood.kicker': 'Cuaderno K-Culture · Vol. 2',
+      'cat.kfood.meta': '120 páginas · 6 capítulos · 108 palabras en coreano para calcar · respuestas',
+      'cat.kfood.price': '$6.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.kdrama.kicker': 'Cuaderno K-Culture · Vol. 3',
+      'cat.kdrama.meta': '120 páginas · 6 capítulos · 108 palabras en coreano para calcar · respuestas',
+      'cat.kdrama.price': '$6.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.kbeauty.kicker': 'Cuaderno K-Culture · Vol. 4',
+      'cat.kbeauty.meta': '120 páginas · 6 capítulos · 108 palabras en coreano para calcar · respuestas',
+      'cat.kbeauty.price': '$6.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.kculture.kicker': 'Cuaderno K-Culture · Vol. 5',
+      'cat.kculture.meta': '120 páginas · 6 capítulos · 108 palabras en coreano para calcar · respuestas',
+      'cat.kculture.price': '$6.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.kct.kicker': 'Cuaderno K-Culture · Vol. 6',
+      'cat.kct.meta': '120 páginas · 6 capítulos · 108 palabras en coreano para calcar · respuestas',
+      'cat.kct.price': '$6.90 en Gumroad · tapa blanda KDP próximamente',
+
+      'audio.eyebrow': 'Escucha gratis',
+      'audio.title': 'Centros de audio gratis',
+      'audio.lead': 'Cada libro de The Korean Master Series tiene su propio centro de audio gratuito — 760 pistas en total, listas para escuchar en cualquier teléfono u ordenador. Sin compra.',
+      'hub.b1.k': 'Libro 1 · Centro de audio',
+      'hub.b1.m': '120 pistas · letras, palabras clave y frases',
+      'hub.b2.k': 'Libro 2 · Centro de audio',
+      'hub.b2.m': '150 pistas · palabras, partículas, patrones y diálogos',
+      'hub.b3.k': 'Libro 3 · Centro de audio',
+      'hub.b3.m': '100 pistas · palabras y frases modelo para escribir',
+      'hub.b4.k': 'Libro 4 · Centro de audio',
+      'hub.b4.m': '150 pistas · pares mínimos, dictados y shadowing',
+      'hub.b5.k': 'Libro 5 · Centro de audio · disponible',
+      'hub.b5.m': '120 pistas · ejemplos de gramática, palabras y relatos',
+      'hub.se.k': 'Edición Especial · Centro de audio',
+      'hub.se.m': '120 pistas · frases imprescindibles y diálogos de viaje',
+
+      'about.eyebrow': 'El autor y el estudio',
+      'about.title': 'S. C. Shin · Color the World Studio',
+      'about.p1': 'S. C. Shin es autor y fundador de Color the World Studio, un estudio independiente de Corea del Sur que crea libros para colorear audaces y fáciles, libros de monumentos del mundo, cuadernos de actividades K-Culture y cuadernos de idioma coreano.',
+      'about.p2': 'Como autor nativo coreano, S. C. Shin verifica cada romanización y cada pista de pronunciación de The Korean Master Series con un motor de pronunciación estándar del coreano. Los libros del estudio están hechos para ser pausas tranquilas y sin pantallas — contornos limpios, espacio generoso y un pequeño viaje por el mundo en cada página: desde los 45 monumentos de World Landmarks Coloring Book y las escenas de perros y gatos de Cozy Paws hasta los cuadernos de K-Pop, K-Food, K-Drama, K-Beauty, K-Culture y K-Culture Travel, y los seis volúmenes de The Korean Master Series.',
+      'about.quote': 'Libros tranquilos y sin pantallas para aprender coreano, colorear el mundo y resolver acertijos en letra grande.',
+      'about.connectTitle': 'Conecta con el estudio',
+      'about.connectNote': '¿Preguntas sobre un libro o una descarga? Escribe al estudio y responde al correo de tu recibo de Gumroad — llega directamente al autor.',
+
+      'footer.tagline': 'Cuadernos de coreano escritos por un autor nativo, libros para colorear de monumentos del mundo, acertijos en letra grande y libros de actividades K-Culture.'
+    }
+  };
+
+  var STR = '[data-i18n]';
+  var nodes = Array.prototype.slice.call(document.querySelectorAll(STR));
+  var metaDesc = document.querySelector('meta[name="description"]');
+
+  // Remember the English source text once.
+  nodes.forEach(function (el) {
+    el.dataset.i18nEn = el.textContent.trim();
+  });
+  var metaDescEn = metaDesc ? metaDesc.getAttribute('content') : null;
+
+  function setLanguage(lang) {
+    if (lang !== 'ko' && lang !== 'es') { lang = 'en'; }
+    var dict = I18N[lang] || null;
+    nodes.forEach(function (el) {
+      var key = el.getAttribute('data-i18n');
+      var val = (dict && dict[key]) ? dict[key] : el.dataset.i18nEn;
+      if (val !== undefined && el.textContent !== val) { el.textContent = val; }
+    });
+    if (metaDesc) {
+      var desc = (dict && dict['doc.desc']) ? dict['doc.desc'] : metaDescEn;
+      if (desc) { metaDesc.setAttribute('content', desc); }
+    }
+    document.documentElement.lang = lang;
+    Array.prototype.forEach.call(document.querySelectorAll('.lang-btn'), function (b) {
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    try { localStorage.setItem('ctw-lang', lang); } catch (e) {}
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.lang-btn'), function (btn) {
+    btn.addEventListener('click', function () {
+      setLanguage(btn.getAttribute('data-lang'));
+    });
+  });
+
+  var saved = null;
+  try { saved = localStorage.getItem('ctw-lang'); } catch (e) {}
+  if (saved && saved !== 'en') {
+    setLanguage(saved);
+  }
+
+  /* ------------------------------------------------------- catalog filters */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.filter-tab'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#catalog-grid .cat-card'));
+
+  function applyFilter(filter) {
+    cards.forEach(function (card) {
+      var show = (filter === 'all') || (card.getAttribute('data-cat') === filter);
+      card.classList.toggle('is-hidden', !show);
+      if (show) { card.classList.add('is-visible'); }
+    });
+    tabs.forEach(function (tab) {
+      var on = tab.getAttribute('data-filter') === filter;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      applyFilter(tab.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---------------------------------------------------------- mobile menu */
+  var header = document.querySelector('.site-header');
+  var navToggle = document.querySelector('.nav-toggle');
+  if (header && navToggle) {
+    navToggle.addEventListener('click', function () {
+      var open = header.classList.toggle('nav-open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('#main-nav a'), function (link) {
+      link.addEventListener('click', function () {
+        header.classList.remove('nav-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  /* -------------------------------------------------- header scroll state */
+  function onScroll() {
+    if (!header) { return; }
+    header.classList.toggle('is-scrolled', window.scrollY > 8);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* --------------------------------------------------------------- reveal */
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    var revealEls = Array.prototype.slice.call(document.querySelectorAll(
+      '.section-head, .path-step, .book-card, .kdp-card, .hub-card, .cat-card, .about-copy, .connect-card'
+    ));
+    revealEls.forEach(function (el) { el.classList.add('js-reveal'); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  }
+})();
