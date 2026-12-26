@@ -107,7 +107,7 @@
 
       'catalog.eyebrow': '전체 카탈로그',
       'catalog.title': '스튜디오의 모든 책',
-      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 23종.',
+      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 24종.',
       'filter.all': '전체',
       'filter.km': '코리안 마스터 시리즈',
       'filter.coloring': '컬러링북',
@@ -319,7 +319,7 @@
 
       'catalog.eyebrow': 'Catálogo completo',
       'catalog.title': 'Todos los libros del estudio',
-      'catalog.lead': 'Filtra por serie para explorar los 23 títulos — cuadernos de coreano, libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
+      'catalog.lead': 'Filtra por serie para explorar los 24 títulos — cuadernos de coreano, libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
       'filter.all': 'Todos',
       'filter.km': 'Serie Korean Master',
       'filter.coloring': 'Para colorear',
