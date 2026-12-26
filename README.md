@@ -6,16 +6,14 @@ published with GitHub Pages at **https://loaddogg.github.io/**.
 A single static page — HTML, CSS and a little JavaScript, no build step — with:
 
 - **Hero** — official crest, studio name, tagline and quick links.
-- **The Korean Master Series** — the six Level 1 volumes (Books 1–5 and the *Travel & Food* Special Edition)
-  plus Level 2, Books 1–5 (*Real Korean Conversation & Nuance*, *Link & Flow Korean*, *Read Longer Korean Stories*, *Catch Fast Korean*, *Write Natural Korean* — the regular finale) with a reading-path strip, edition colours,
-  prices, live/coming-soon status and each book's **Free Audio Hub** link.
+- **The Korean Master Series** — grouped into **Part 1 · Season 1 (Level 1 · 6-Book Set)** (Books 1–5 plus the *Travel & Food* Special Edition) and **Part 2 · Season 2 (Level 2 · 6-Book Set)** (*Real Korean Conversation & Nuance*, *Link & Flow Korean*, *Read Longer Korean Stories*, *Catch Fast Korean*, *Write Natural Korean* — the regular finale — plus the Special Edition *Beyond the Subtitles: K-Drama Korean*). Each group opens with a **6-book bundle card** (Part 1 $34.90 · SAVE 35% · 1,056 pages · 760 tracks / Part 2 $39.90 · SAVE 33% · 1,126 pages · 830 tracks · 32 ink illustrations) and its own bundle cover image. Every book card shows edition colour, price, live/coming-soon status and its **Free Audio Hub** link.
 - **Live on Amazon KDP** — the four paperbacks now on Amazon (`amazon.com/dp/{ASIN}`), each paired
   with its printable PDF edition on Gumroad.
-- **Complete Catalog** — all 26 titles with category filter tabs
+- **Complete Catalog** — all 29 titles with category filter tabs
   (All · Korean Master Series · Coloring Books · Puzzle Books · K-Culture Workbooks).
-- **Free Audio Hubs** — the eleven companion hubs hosted at
+- **Free Audio Hubs** — the twelve companion hubs hosted at
   `https://loaddogg.github.io/hangul-master-14days/` (`/`, `/book2/`, `/write/`, `/listen/`,
-  `/read/`, `/book3/`, `/level2-talk/`, `/level2-grammar/`, `/level2-read/`, `/level2-listen/`, `/level2-write/`).
+  `/read/`, `/book3/`, `/level2-talk/`, `/level2-grammar/`, `/level2-read/`, `/level2-listen/`, `/level2-write/`, `/level2-dialogues/`).
 - **About the Author & Studio** — short bio and studio links
   (Amazon Author Central, Gumroad, Instagram, Pinterest, email).
 - **Language toggle** — EN / 한국어 / ES for the navigation, hero, section headings and key UI copy.
@@ -28,7 +26,7 @@ A single static page — HTML, CSS and a little JavaScript, no build step — wi
 index.html              the page
 assets/css/style.css    styles (Deep Navy #101E38 · Champagne Gold #E8B954 · Warm Ivory #FFFBF2)
 assets/js/main.js       language toggle, catalog filter, mobile nav, scroll reveal
-assets/covers/*.jpg     25 cover thumbnails, 480 px wide, JPEG q82 (~1.3 MB total)
+assets/covers/*.jpg     28 cover thumbnails (back covers, Level 2 Special Edition; the two bundle cards are 640×360), JPEG q82
 assets/logo*.png        official crest (cropped from the studio logo), favicon, touch icon
 ```
 
@@ -53,8 +51,8 @@ python3 -m http.server 8000
 
 | Series | Titles | Where to buy |
 |---|---|---|
-| The Korean Master Series — Level 1 (Books 1–5 + Special Edition) | 6 | Gumroad (Books 1–5 + Special Edition live); Amazon KDP paperbacks coming soon |
-| The Korean Master Series — Level 2, Books 1–5 (*Real Korean Conversation & Nuance*, *Link & Flow Korean*, *Read Longer Korean Stories*, *Catch Fast Korean*, *Write Natural Korean* — the regular finale) | 5 | Gumroad live ($9.90) · Amazon KDP coming soon |
+| The Korean Master Series — Part 1 · Level 1 (Books 1–5 + *Travel & Food* Special Edition) | 6 | Gumroad live ($8.90 each) · **Part 1 Complete Bundle $34.90** (SAVE 35%) · Amazon KDP coming soon |
+| The Korean Master Series — Part 2 · Level 2 (Books 1–5 + *Beyond the Subtitles: K-Drama Korean* Special Edition) | 6 | Gumroad live ($9.90 each) · **Part 2 Complete Bundle $39.90** (SAVE 33%) · Amazon KDP coming soon |
 | World Landmarks Coloring Books (Vol. 1–5 + Vol. 1–3 Bundle) | 6 | Gumroad (Vol. 1–4 + Bundle live; Vol. 5 coming soon); Amazon KDP (Vol. 1 & 2 live) |
 | Cozy Paws Coloring Book | 1 | Amazon KDP live · Gumroad PDF live |
 | Brain Boost Puzzle Book | 1 | Amazon KDP live · Gumroad PDF live |
