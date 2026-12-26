@@ -7,15 +7,15 @@ A single static page — HTML, CSS and a little JavaScript, no build step — wi
 
 - **Hero** — official crest, studio name, tagline and quick links.
 - **The Korean Master Series** — the six Level 1 volumes (Books 1–5 and the *Travel & Food* Special Edition)
-  plus Level 2, Books 1–2 (*Real Korean Conversation & Nuance*, *Link & Flow Korean*) with a reading-path strip, edition colours,
+  plus Level 2, Books 1–3 (*Real Korean Conversation & Nuance*, *Link & Flow Korean*, *Read Longer Korean Stories*) with a reading-path strip, edition colours,
   prices, live/coming-soon status and each book's **Free Audio Hub** link.
 - **Live on Amazon KDP** — the four paperbacks now on Amazon (`amazon.com/dp/{ASIN}`), each paired
   with its printable PDF edition on Gumroad.
-- **Complete Catalog** — all 23 titles with category filter tabs
+- **Complete Catalog** — all 24 titles with category filter tabs
   (All · Korean Master Series · Coloring Books · Puzzle Books · K-Culture Workbooks).
-- **Free Audio Hubs** — the eight companion hubs hosted at
+- **Free Audio Hubs** — the nine companion hubs hosted at
   `https://loaddogg.github.io/hangul-master-14days/` (`/`, `/book2/`, `/write/`, `/listen/`,
-  `/read/`, `/book3/`, `/level2-talk/`, `/level2-grammar/`).
+  `/read/`, `/book3/`, `/level2-talk/`, `/level2-grammar/`, `/level2-read/`).
 - **About the Author & Studio** — short bio and studio links
   (Amazon Author Central, Gumroad, Instagram, Pinterest, email).
 - **Language toggle** — EN / 한국어 / ES for the navigation, hero, section headings and key UI copy.
