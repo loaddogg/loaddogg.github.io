@@ -13,7 +13,7 @@
   var I18N = {
     ko: {
       'doc.title': '컬러 더 월드 스튜디오 — S. C. Shin의 책 · 코리안 마스터 시리즈, 컬러링·퍼즐북',
-      'doc.desc': 'S. C. Shin(컬러 더 월드 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 9곳.',
+      'doc.desc': 'S. C. Shin(컬러 더 월드 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 11곳.',
 
       'nav.series': '코리안 시리즈',
       'nav.kdp': '아마존 도서',
@@ -29,11 +29,11 @@
       'hero.stat1': '더 코리안 마스터 시리즈 완결 권수',
       'hero.stat2': '검로드에서 판매 중인 도서',
       'hero.stat3': '아마존 KDP 페이퍼백 출간 도서',
-      'hero.stat4': '무료 오디오 트랙 · 허브 9곳',
+      'hero.stat4': '무료 오디오 트랙 · 허브 11곳',
 
       'km.eyebrow': '대표 시리즈',
       'km.title': '더 코리안 마스터 시리즈',
-      'km.lead': '레벨 1 완결 6권 — 차례로 이어지는 5권과 Travel & Food 스페셜 에디션 — 그리고 레벨 2, 1권 Real Korean Conversation & Nuance, 2권 Link & Flow Korean, 3권 Read Longer Korean Stories. 모든 책은 인쇄용 워크북 PDF이며, 권마다 전용 무료 오디오 허브가 있습니다. 시리즈 흐름: 시즌 1 기초 → 시즌 2 심화 → 한국 설화·이야기 시리즈(출간 예정) → 별도 TOPIK 대비 시리즈.',
+      'km.lead': '레벨 1 완결 6권 — 차례로 이어지는 5권과 Travel & Food 스페셜 에디션 — 그리고 레벨 2, 1권 Real Korean Conversation & Nuance, 2권 Link & Flow Korean, 3권 Read Longer Korean Stories, 4권 Catch Fast Korean, 5권 Write Natural Korean(정규 피날레). 모든 책은 인쇄용 워크북 PDF이며, 권마다 전용 무료 오디오 허브가 있습니다. 시리즈 흐름: 시즌 1 기초 → 시즌 2 심화(정규 완결) → 시즌 2 스페셜 에디션(출간 예정) → 한국 설화·이야기 시리즈(출간 예정) → 별도 TOPIK 대비 시리즈.',
 
       'path.read': '읽기', 'path.read.m': '14일 · Book 1',
       'path.speak': '말하기', 'path.speak.m': '21일 · Book 2',
@@ -69,6 +69,12 @@
       'km.l2b3': '레벨 2 · 3권', 'km.l2b3.edition': '딥 올리브 그린 에디션',
       'km.l2b3.f1': '190쪽 · 8.5 × 11 in · 인쇄용 PDF',
       'km.l2b3.f2': '오디오 120트랙 · 실전 글 30편 · 로마자 0%',
+      'km.l2b4': '레벨 2 · 4권', 'km.l2b4.edition': '딥 미드나잇 인디고 에디션',
+      'km.l2b4.f1': '190쪽 · 8.5 × 11 in · 인쇄용 PDF',
+      'km.l2b4.f2': '오디오 150트랙 · 실전 대화 30편 · 로마자 0%',
+      'km.l2b5': '레벨 2 · 5권 · 피날레', 'km.l2b5.edition': '딥 브론즈 앰버 에디션',
+      'km.l2b5.f1': '190쪽 · 8.5 × 11 in · 인쇄용 PDF',
+      'km.l2b5.f2': '오디오 120트랙 · 작문 드릴 300개 · 로마자 0%',
 
       'offer.gumroad': '검로드 · PDF',
       'offer.kdp': '아마존 KDP · 페이퍼백',
@@ -107,7 +113,7 @@
 
       'catalog.eyebrow': '전체 카탈로그',
       'catalog.title': '스튜디오의 모든 책',
-      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 24종.',
+      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 26종.',
       'filter.all': '전체',
       'filter.km': '코리안 마스터 시리즈',
       'filter.coloring': '컬러링북',
@@ -141,6 +147,12 @@
       'cat.kml2b3.kicker': '더 코리안 마스터 시리즈 · 레벨 2 · 3권',
       'cat.kml2b3.meta': '190쪽 · 오디오 120트랙 · 실전 텍스트 30편',
       'cat.kml2b3.price': '검로드 $9.90 · KDP 페이퍼백 출간 예정',
+      'cat.kml2b4.kicker': '더 코리안 마스터 시리즈 · 레벨 2 · 4권',
+      'cat.kml2b4.meta': '190쪽 · 오디오 150트랙 · 실전 대화 30편',
+      'cat.kml2b4.price': '검로드 $9.90 · KDP 페이퍼백 출간 예정',
+      'cat.kml2b5.kicker': '더 코리안 마스터 시리즈 · 레벨 2 · 5권 · 피날레',
+      'cat.kml2b5.meta': '190쪽 · 오디오 120트랙 · 드릴 300개',
+      'cat.kml2b5.price': '검로드 $9.90 · KDP 페이퍼백 출간 예정',
 
       'cat.lm1.kicker': '세계 랜드마크 컬러링북 · Vol. 1',
       'cat.lm1.meta': '랜드마크 45곳 · 19개국 · A4 PDF + 아이패드 PNG',
@@ -192,7 +204,7 @@
 
       'audio.eyebrow': '무료로 듣기',
       'audio.title': '무료 오디오 허브',
-      'audio.lead': '더 코리안 마스터 시리즈의 모든 책에 전용 무료 오디오 허브가 있습니다 — 총 1,180트랙을 휴대폰이나 컴퓨터에서 바로 재생하세요. 구매 없이도 들을 수 있습니다.',
+      'audio.lead': '더 코리안 마스터 시리즈의 모든 책에 전용 무료 오디오 허브가 있습니다 — 총 1,450트랙을 휴대폰이나 컴퓨터에서 바로 재생하세요. 구매 없이도 들을 수 있습니다.',
       'hub.b1.k': 'Book 1 · 오디오 허브',
       'hub.b1.m': '120트랙 · 글자, 핵심 단어 & 표현',
       'hub.b2.k': 'Book 2 · 오디오 허브',
@@ -211,11 +223,15 @@
       'hub.l2b2.m': '150트랙 · 문장 연결어와 단계별 문장 확장',
       'hub.l2b3.k': '레벨 2 · 3권 · 오디오 허브',
       'hub.l2b3.m': '120트랙 · 30편 이야기: 본문 독해, 문장 뼈대, 핵심 문장',
+      'hub.l2b4.k': '레벨 2 · 4권 · 오디오 허브',
+      'hub.l2b4.m': '150트랙 · 받아쓰기, 빠른 말 vs 또박또박, 섀도잉',
+      'hub.l2b5.k': '레벨 2 · 5권 · 오디오 허브 · 피날레',
+      'hub.l2b5.m': '120트랙 · 전→후 비교, 모범 답안, 쓰기 과제',
 
       'about.eyebrow': '작가와 스튜디오',
       'about.title': 'S. C. Shin · 컬러 더 월드 스튜디오',
       'about.p1': 'S. C. Shin은 한국의 독립 스튜디오 컬러 더 월드 스튜디오의 작가이자 대표입니다. 굵고 쉬운 컬러링북, 세계 랜드마크 컬러링북, K-컬처 활동 워크북, 한국어 학습서를 만듭니다.',
-      'about.p2': '한국인 작가로서 S. C. Shin은 더 코리안 마스터 시리즈의 모든 로마자 표기와 발음 힌트를 표준 한국어 발음 엔진으로 검증합니다. 스튜디오의 책은 조용하고 화면 없는 휴식을 위해 만들었습니다 — 깔끔한 선, 넉넉한 여백, 그리고 페이지마다 떠나는 작은 세계 여행: 세계 랜드마크 컬러링북 시리즈의 45개 랜드마크와 코지 포즈의 다정한 강아지·고양이 장면부터 K-Pop, K-Food, K-Drama, K-Beauty, K-Culture, K-Culture Travel 워크북, 그리고 더 코리안 마스터 시리즈 6권과 레벨 2: Real Korean Conversation & Nuance, Link & Flow Korean, Read Longer Korean Stories까지.',
+      'about.p2': '한국인 작가로서 S. C. Shin은 더 코리안 마스터 시리즈의 모든 로마자 표기와 발음 힌트를 표준 한국어 발음 엔진으로 검증합니다. 스튜디오의 책은 조용하고 화면 없는 휴식을 위해 만들었습니다 — 깔끔한 선, 넉넉한 여백, 그리고 페이지마다 떠나는 작은 세계 여행: 세계 랜드마크 컬러링북 시리즈의 45개 랜드마크와 코지 포즈의 다정한 강아지·고양이 장면부터 K-Pop, K-Food, K-Drama, K-Beauty, K-Culture, K-Culture Travel 워크북, 그리고 더 코리안 마스터 시리즈 6권과 레벨 2: Real Korean Conversation & Nuance, Link & Flow Korean, Read Longer Korean Stories, Catch Fast Korean, Write Natural Korean까지.',
       'about.quote': '한국어를 배우고, 세상을 색칠하고, 큰글씨로 퍼즐을 즐기는 조용한 화면 없는 책.',
       'about.connectTitle': '스튜디오와 연결하기',
       'about.connectNote': '책이나 다운로드에 대해 궁금한 점이 있으면 스튜디오로 메일을 보내거나 검로드 영수증 메일에 답장해 주세요. 작가에게 바로 전달됩니다.',
@@ -225,7 +241,7 @@
 
     es: {
       'doc.title': 'Color the World Studio — Libros de S. C. Shin · The Korean Master Series, libros para colorear y de acertijos',
-      'doc.desc': 'Catálogo oficial de Color the World Studio, de S. C. Shin: The Korean Master Series, libros para colorear de monumentos del mundo, libros de acertijos en letra grande y cuadernos de actividades K-Culture, con 9 centros de audio gratis.',
+      'doc.desc': 'Catálogo oficial de Color the World Studio, de S. C. Shin: The Korean Master Series, libros para colorear de monumentos del mundo, libros de acertijos en letra grande y cuadernos de actividades K-Culture, con 11 centros de audio gratis.',
 
       'nav.series': 'Serie Korean',
       'nav.kdp': 'En Amazon',
@@ -241,11 +257,11 @@
       'hero.stat1': 'Volúmenes de The Korean Master Series',
       'hero.stat2': 'Títulos a la venta en Gumroad',
       'hero.stat3': 'Libros a la venta en Amazon KDP',
-      'hero.stat4': 'Pistas de audio gratis en 9 centros',
+      'hero.stat4': 'Pistas de audio gratis en 11 centros',
 
       'km.eyebrow': 'Serie destacada',
       'km.title': 'The Korean Master Series',
-      'km.lead': 'Seis volúmenes de Nivel 1 — cinco libros progresivos y una Edición Especial de Travel & Food — más el Nivel 2, Libros 1–3: Real Korean Conversation & Nuance, Link & Flow Korean y Read Longer Korean Stories. Cada volumen es un cuaderno imprimible con su propio centro de audio gratuito en línea. El recorrido: Temporada 1 Fundamento → Temporada 2 Intermedio → una serie de cuentos tradicionales coreanos (próximamente) → una serie aparte de preparación TOPIK.',
+      'km.lead': 'Seis volúmenes de Nivel 1 — cinco libros progresivos y una Edición Especial de Travel & Food — más el Nivel 2, Libros 1–5: Real Korean Conversation & Nuance, Link & Flow Korean, Read Longer Korean Stories, Catch Fast Korean y Write Natural Korean, el final regular. Cada volumen es un cuaderno imprimible con su propio centro de audio gratuito en línea. El recorrido: Temporada 1 Fundamento → Temporada 2 Intermedio (ya completa) → la Edición Especial de la Temporada 2 (próximamente) → una serie de cuentos tradicionales coreanos (próximamente) → una serie aparte de preparación TOPIK.',
 
       'path.read': 'Leer', 'path.read.m': '14 días · Libro 1',
       'path.speak': 'Hablar', 'path.speak.m': '21 días · Libro 2',
@@ -281,6 +297,12 @@
       'km.l2b3': 'Nivel 2 · Libro 3', 'km.l2b3.edition': 'Edición verde oliva profundo',
       'km.l2b3.f1': '190 páginas · 8.5 × 11 pulg. · PDF imprimible',
       'km.l2b3.f2': '120 pistas de audio · 30 textos reales · 0 % de romanización',
+      'km.l2b4': 'Nivel 2 · Libro 4', 'km.l2b4.edition': 'Edición índigo medianoche profundo',
+      'km.l2b4.f1': '190 páginas · 8.5 × 11 pulg. · PDF imprimible',
+      'km.l2b4.f2': '150 pistas de audio · 30 conversaciones reales · 0 % de romanización',
+      'km.l2b5': 'Nivel 2 · Libro 5 · Final', 'km.l2b5.edition': 'Edición bronce ámbar profundo',
+      'km.l2b5.f1': '190 páginas · 8.5 × 11 pulg. · PDF imprimible',
+      'km.l2b5.f2': '120 pistas de audio · 300 ejercicios · 0 % de romanización',
 
       'offer.gumroad': 'Gumroad · PDF',
       'offer.kdp': 'Amazon KDP · Tapa blanda',
@@ -319,7 +341,7 @@
 
       'catalog.eyebrow': 'Catálogo completo',
       'catalog.title': 'Todos los libros del estudio',
-      'catalog.lead': 'Filtra por serie para explorar los 24 títulos — cuadernos de coreano, libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
+      'catalog.lead': 'Filtra por serie para explorar los 26 títulos — cuadernos de coreano, libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
       'filter.all': 'Todos',
       'filter.km': 'Serie Korean Master',
       'filter.coloring': 'Para colorear',
@@ -353,6 +375,12 @@
       'cat.kml2b3.kicker': 'The Korean Master Series · Nivel 2 · Libro 3',
       'cat.kml2b3.meta': '190 páginas · 120 pistas de audio · 30 textos reales',
       'cat.kml2b3.price': '$9.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.kml2b4.kicker': 'The Korean Master Series · Nivel 2 · Libro 4',
+      'cat.kml2b4.meta': '190 páginas · 150 pistas de audio · 30 conversaciones reales',
+      'cat.kml2b4.price': '$9.90 en Gumroad · tapa blanda KDP próximamente',
+      'cat.kml2b5.kicker': 'The Korean Master Series · Nivel 2 · Libro 5 · Final',
+      'cat.kml2b5.meta': '190 páginas · 120 pistas de audio · 300 ejercicios',
+      'cat.kml2b5.price': '$9.90 en Gumroad · tapa blanda KDP próximamente',
 
       'cat.lm1.kicker': 'World Landmarks Coloring Book · Vol. 1',
       'cat.lm1.meta': '45 monumentos · 19 países · PDF A4 + PNG para iPad',
@@ -404,7 +432,7 @@
 
       'audio.eyebrow': 'Escucha gratis',
       'audio.title': 'Centros de audio gratis',
-      'audio.lead': 'Cada libro de The Korean Master Series tiene su propio centro de audio gratuito — 1,180 pistas en total, listas para escuchar en cualquier teléfono u ordenador. Sin compra.',
+      'audio.lead': 'Cada libro de The Korean Master Series tiene su propio centro de audio gratuito — 1,450 pistas en total, listas para escuchar en cualquier teléfono u ordenador. Sin compra.',
       'hub.b1.k': 'Libro 1 · Centro de audio',
       'hub.b1.m': '120 pistas · letras, palabras clave y frases',
       'hub.b2.k': 'Libro 2 · Centro de audio',
@@ -423,11 +451,15 @@
       'hub.l2b2.m': '150 pistas · conectores de frases y cadenas de construcción',
       'hub.l2b3.k': 'Nivel 2 · Libro 3 · Centro de audio',
       'hub.l2b3.m': '120 pistas · 30 historias: lecturas, esqueletos de frase y frases clave',
+      'hub.l2b4.k': 'Nivel 2 · Libro 4 · Centro de audio',
+      'hub.l2b4.m': '150 pistas · dictados, pares rápido vs claro y shadowing',
+      'hub.l2b5.k': 'Nivel 2 · Libro 5 · Centro de audio · Final',
+      'hub.l2b5.m': '120 pistas · pares antes→después, respuestas modelo y consignas',
 
       'about.eyebrow': 'El autor y el estudio',
       'about.title': 'S. C. Shin · Color the World Studio',
       'about.p1': 'S. C. Shin es autor y fundador de Color the World Studio, un estudio independiente de Corea del Sur que crea libros para colorear audaces y fáciles, libros de monumentos del mundo, cuadernos de actividades K-Culture y cuadernos de idioma coreano.',
-      'about.p2': 'Como autor nativo coreano, S. C. Shin verifica cada romanización y cada pista de pronunciación de The Korean Master Series con un motor de pronunciación estándar del coreano. Los libros del estudio están hechos para ser pausas tranquilas y sin pantallas — contornos limpios, espacio generoso y un pequeño viaje por el mundo en cada página: desde los 45 monumentos de World Landmarks Coloring Book y las escenas de perros y gatos de Cozy Paws hasta los cuadernos de K-Pop, K-Food, K-Drama, K-Beauty, K-Culture y K-Culture Travel, y los seis volúmenes de The Korean Master Series más el Nivel 2: Real Korean Conversation & Nuance, Link & Flow Korean y Read Longer Korean Stories.',
+      'about.p2': 'Como autor nativo coreano, S. C. Shin verifica cada romanización y cada pista de pronunciación de The Korean Master Series con un motor de pronunciación estándar del coreano. Los libros del estudio están hechos para ser pausas tranquilas y sin pantallas — contornos limpios, espacio generoso y un pequeño viaje por el mundo en cada página: desde los 45 monumentos de World Landmarks Coloring Book y las escenas de perros y gatos de Cozy Paws hasta los cuadernos de K-Pop, K-Food, K-Drama, K-Beauty, K-Culture y K-Culture Travel, y los seis volúmenes de The Korean Master Series más el Nivel 2: Real Korean Conversation & Nuance, Link & Flow Korean, Read Longer Korean Stories, Catch Fast Korean y Write Natural Korean.',
       'about.quote': 'Libros tranquilos y sin pantallas para aprender coreano, colorear el mundo y resolver acertijos en letra grande.',
       'about.connectTitle': 'Conecta con el estudio',
       'about.connectNote': '¿Preguntas sobre un libro o una descarga? Escribe al estudio y responde al correo de tu recibo de Gumroad — llega directamente al autor.',
