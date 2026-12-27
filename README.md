@@ -7,8 +7,8 @@ A single static page — HTML, CSS and a little JavaScript, no build step — wi
 
 - **Hero** — official crest, studio name, tagline and quick links.
 - **The Korean Master Series** — grouped into **Part 1 · Season 1 (Level 1 · 6-Book Set)** (Books 1–5 plus the *Travel & Food* Special Edition) and **Part 2 · Season 2 (Level 2 · 6-Book Set)** (*Real Korean Conversation & Nuance*, *Link & Flow Korean*, *Read Longer Korean Stories*, *Catch Fast Korean*, *Write Natural Korean* — the regular finale — plus the Special Edition *Beyond the Subtitles: K-Drama Korean*). Each group opens with a **6-book bundle card** (Part 1 $34.90 · SAVE 35% · 1,056 pages · 760 tracks / Part 2 $39.90 · SAVE 33% · 1,126 pages · 830 tracks · 32 ink illustrations) and its own bundle cover image. Every book card shows edition colour, price, live/coming-soon status and its **Free Audio Hub** link.
-- **Live on Amazon KDP** — the four paperbacks now on Amazon (`amazon.com/dp/{ASIN}`), each paired
-  with its printable PDF edition on Gumroad.
+- **Live on Amazon KDP** — the six paperbacks now on Amazon (`amazon.com/dp/{ASIN}`), each paired
+  with its printable PDF edition on Gumroad (four coloring & puzzle books plus *Read Hangul in 14 Days* and *Speak & Build Korean in 21 Days*).
 - **Complete Catalog** — all 29 titles with category filter tabs
   (All · Korean Master Series · Coloring Books · Puzzle Books · K-Culture Workbooks).
 - **Free Audio Hubs** — the twelve companion hubs hosted at
@@ -51,7 +51,7 @@ python3 -m http.server 8000
 
 | Series | Titles | Where to buy |
 |---|---|---|
-| The Korean Master Series — Part 1 · Level 1 (Books 1–5 + *Travel & Food* Special Edition) | 6 | Gumroad live ($8.90 each) · **Part 1 Complete Bundle $34.90** (SAVE 35%) · Amazon KDP coming soon |
+| The Korean Master Series — Part 1 · Level 1 (Books 1–5 + *Travel & Food* Special Edition) | 6 | Gumroad live ($8.90 each) · **Part 1 Complete Bundle $34.90** (SAVE 35%) · Amazon KDP live for Books 1–2 ($13.99 each) · Books 3–6 coming soon |
 | The Korean Master Series — Part 2 · Level 2 (Books 1–5 + *Beyond the Subtitles: K-Drama Korean* Special Edition) | 6 | Gumroad live ($9.90 each) · **Part 2 Complete Bundle $39.90** (SAVE 33%) · Amazon KDP coming soon |
 | World Landmarks Coloring Books (Vol. 1–5 + Vol. 1–3 Bundle) | 6 | Gumroad (Vol. 1–4 + Bundle live; Vol. 5 coming soon); Amazon KDP (Vol. 1 & 2 live) |
 | Cozy Paws Coloring Book | 1 | Amazon KDP live · Gumroad PDF live |
