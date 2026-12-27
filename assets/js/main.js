@@ -1,4 +1,4 @@
-/* Color the World Studio — homepage interactions
+/* KORIBON STUDIO — homepage interactions
    - Language toggle (EN / 한국어 / ES) for nav, headings and key UI copy
    - Catalog category filter tabs
    - Mobile navigation + header scroll state
@@ -12,8 +12,10 @@
   /* ------------------------------------------------------------------ i18n */
   var I18N = {
     ko: {
-      'doc.title': '컬러 더 월드 스튜디오 — S. C. Shin의 책 · 코리안 마스터 시리즈, 컬러링·퍼즐북',
-      'doc.desc': 'S. C. Shin(컬러 더 월드 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈(레벨 1·2 세트 번들 포함), 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 12곳.',
+      'doc.title': '코리본 스튜디오 — S. C. Shin의 책 · 코리안 마스터 시리즈, 컬러링·퍼즐북',
+      'doc.desc': 'S. C. Shin(코리본 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈(레벨 1·2 세트 번들 포함), 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 12곳.',
+
+      'brand.sub': '코리본 스튜디오 · S. C. Shin의 책',
 
       'nav.series': '코리안 시리즈',
       'nav.kdp': '아마존 도서',
@@ -22,6 +24,7 @@
       'nav.about': '소개',
 
       'hero.eyebrow': '공식 책 카탈로그',
+      'hero.title': '코리본 스튜디오',
       'hero.tagline': '한국인 작가가 직접 쓴 한국어 학습서, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북',
       'hero.cta1': '코리안 시리즈 보기',
       'hero.cta2': '전체 도서 둘러보기',
@@ -271,19 +274,23 @@
       'hub.l2b5.m': '120트랙 · 전→후 비교, 모범 답안, 쓰기 과제',
 
       'about.eyebrow': '작가와 스튜디오',
-      'about.title': 'S. C. Shin · 컬러 더 월드 스튜디오',
-      'about.p1': 'S. C. Shin은 한국의 독립 스튜디오 컬러 더 월드 스튜디오의 작가이자 대표입니다. 굵고 쉬운 컬러링북, 세계 랜드마크 컬러링북, K-컬처 활동 워크북, 한국어 학습서를 만듭니다.',
+      'about.title': 'S. C. Shin · 코리본 스튜디오',
+      'about.p1': 'S. C. Shin은 한국의 독립 스튜디오 코리본 스튜디오(KORIBON STUDIO)의 작가이자 대표입니다. 굵고 쉬운 컬러링북, 세계 랜드마크 컬러링북, K-컬처 활동 워크북, 한국어 학습서를 만듭니다.',
       'about.p2': '한국인 작가로서 S. C. Shin은 더 코리안 마스터 시리즈의 모든 로마자 표기와 발음 힌트를 표준 한국어 발음 엔진으로 검증합니다. 스튜디오의 책은 조용하고 화면 없는 휴식을 위해 만들었습니다 — 깔끔한 선, 넉넉한 여백, 그리고 페이지마다 떠나는 작은 세계 여행: 세계 랜드마크 컬러링북 시리즈의 45개 랜드마크와 코지 포즈의 다정한 강아지·고양이 장면부터 K-Pop, K-Food, K-Drama, K-Beauty, K-Culture, K-Culture Travel 워크북, 그리고 더 코리안 마스터 시리즈 6권과 레벨 2: Real Korean Conversation & Nuance, Link & Flow Korean, Read Longer Korean Stories, Catch Fast Korean, Write Natural Korean, 그리고 레벨 2 스페셜 에디션 Beyond the Subtitles: K-Drama Korean까지.',
       'about.quote': '한국어를 배우고, 세상을 색칠하고, 큰글씨로 퍼즐을 즐기는 조용한 화면 없는 책.',
       'about.connectTitle': '스튜디오와 연결하기',
       'about.connectNote': '책이나 다운로드에 대해 궁금한 점이 있으면 스튜디오로 메일을 보내거나 검로드 영수증 메일에 답장해 주세요. 작가에게 바로 전달됩니다.',
 
-      'footer.tagline': '한국인 작가가 쓴 한국어 학습서, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북.'
+      'footer.tagline': '한국인 작가가 쓴 한국어 학습서, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북.',
+      'footer.name': '코리본 스튜디오',
+      'footer.copy': '© 2026 코리본 스튜디오 · S. C. Shin'
     },
 
     es: {
-      'doc.title': 'Color the World Studio — Libros de S. C. Shin · The Korean Master Series, libros para colorear y de acertijos',
-      'doc.desc': 'Catálogo oficial de Color the World Studio, de S. C. Shin: The Korean Master Series (con paquetes de Nivel 1 y Nivel 2), libros para colorear de monumentos del mundo, libros de acertijos en letra grande y cuadernos de actividades K-Culture, con 12 centros de audio gratis.',
+      'doc.title': 'KORIBON STUDIO — Libros de S. C. Shin · The Korean Master Series, libros para colorear y de acertijos',
+      'doc.desc': 'Catálogo oficial de KORIBON STUDIO, de S. C. Shin: The Korean Master Series (con paquetes de Nivel 1 y Nivel 2), libros para colorear de monumentos del mundo, libros de acertijos en letra grande y cuadernos de actividades K-Culture, con 12 centros de audio gratis.',
+
+      'brand.sub': 'Libros de S. C. Shin',
 
       'nav.series': 'Serie Korean',
       'nav.kdp': 'En Amazon',
@@ -292,6 +299,7 @@
       'nav.about': 'Acerca de',
 
       'hero.eyebrow': 'Catálogo oficial de libros',
+      'hero.title': 'KORIBON STUDIO',
       'hero.tagline': 'Libros de coreano de un autor nativo coreano, libros para colorear de monumentos del mundo y acertijos en letra grande',
       'hero.cta1': 'Ver la serie Korean',
       'hero.cta2': 'Ver todos los libros',
@@ -541,14 +549,16 @@
       'hub.l2b5.m': '120 pistas · pares antes→después, respuestas modelo y consignas',
 
       'about.eyebrow': 'El autor y el estudio',
-      'about.title': 'S. C. Shin · Color the World Studio',
-      'about.p1': 'S. C. Shin es autor y fundador de Color the World Studio, un estudio independiente de Corea del Sur que crea libros para colorear audaces y fáciles, libros de monumentos del mundo, cuadernos de actividades K-Culture y cuadernos de idioma coreano.',
+      'about.title': 'S. C. Shin · KORIBON STUDIO',
+      'about.p1': 'S. C. Shin es autor y fundador de KORIBON STUDIO, un estudio independiente de Corea del Sur que crea libros para colorear audaces y fáciles, libros de monumentos del mundo, cuadernos de actividades K-Culture y cuadernos de idioma coreano.',
       'about.p2': 'Como autor nativo coreano, S. C. Shin verifica cada romanización y cada pista de pronunciación de The Korean Master Series con un motor de pronunciación estándar del coreano. Los libros del estudio están hechos para ser pausas tranquilas y sin pantallas — contornos limpios, espacio generoso y un pequeño viaje por el mundo en cada página: desde los 45 monumentos de World Landmarks Coloring Book y las escenas de perros y gatos de Cozy Paws hasta los cuadernos de K-Pop, K-Food, K-Drama, K-Beauty, K-Culture y K-Culture Travel, y los seis volúmenes de The Korean Master Series más el Nivel 2: Real Korean Conversation & Nuance, Link & Flow Korean, Read Longer Korean Stories, Catch Fast Korean, Write Natural Korean y la Edición Especial de Nivel 2 Beyond the Subtitles: K-Drama Korean.',
       'about.quote': 'Libros tranquilos y sin pantallas para aprender coreano, colorear el mundo y resolver acertijos en letra grande.',
       'about.connectTitle': 'Conecta con el estudio',
       'about.connectNote': '¿Preguntas sobre un libro o una descarga? Escribe al estudio y responde al correo de tu recibo de Gumroad — llega directamente al autor.',
 
-      'footer.tagline': 'Cuadernos de coreano escritos por un autor nativo, libros para colorear de monumentos del mundo, acertijos en letra grande y libros de actividades K-Culture.'
+      'footer.tagline': 'Cuadernos de coreano escritos por un autor nativo, libros para colorear de monumentos del mundo, acertijos en letra grande y libros de actividades K-Culture.',
+      'footer.name': 'KORIBON STUDIO',
+      'footer.copy': '© 2026 KORIBON STUDIO · S. C. Shin'
     }
   };
 

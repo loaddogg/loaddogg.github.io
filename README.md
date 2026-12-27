@@ -1,11 +1,13 @@
-# Color the World Studio — Official Book Catalog
+# KORIBON STUDIO (코리본 스튜디오) — Official Book Catalog
 
-The official book catalog homepage for **Color the World Studio** by **S. C. Shin**,
+The official book catalog homepage for **KORIBON STUDIO** (코리본 스튜디오) by **S. C. Shin**,
 published with GitHub Pages at **https://loaddogg.github.io/**.
+
+> 2026-12-27 리브랜딩: `Color the World Studio` → **`KORIBON STUDIO` (코리본 스튜디오)**. 로고·헤더·메타·OG·3개 언어(EN/한국어/ES)·푸터를 새 브랜드로 교체했고, 정지된 인스타그램(`@colortheworld.kr`) 링크는 제거하고 TikTok(`@sungchul.shin2`)을 연결했습니다. 스토어 URL(`colortheworld.gumroad.com`)과 Amazon 저자 URL(`amazon.com/author/colortheworldstudio`)은 실제 라이브 주소이므로 그대로 유지합니다.
 
 A single static page — HTML, CSS and a little JavaScript, no build step — with:
 
-- **Hero** — official crest, studio name, tagline and quick links.
+- **Hero** — official KORIBON emblem (gold book-K with vermilion ribbon), studio name, tagline and quick links.
 - **The Korean Master Series** — grouped into **Part 1 · Season 1 (Level 1 · 6-Book Set)** (Books 1–5 plus the *Travel & Food* Special Edition) and **Part 2 · Season 2 (Level 2 · 6-Book Set)** (*Real Korean Conversation & Nuance*, *Link & Flow Korean*, *Read Longer Korean Stories*, *Catch Fast Korean*, *Write Natural Korean* — the regular finale — plus the Special Edition *Beyond the Subtitles: K-Drama Korean*). Each group opens with a **6-book bundle card** (Part 1 $34.90 · SAVE 35% · 1,056 pages · 760 tracks / Part 2 $39.90 · SAVE 33% · 1,126 pages · 830 tracks · 32 ink illustrations) and its own bundle cover image. Every book card shows edition colour, price, live/coming-soon status and its **Free Audio Hub** link.
 - **Live on Amazon KDP** — the six paperbacks now on Amazon (`amazon.com/dp/{ASIN}`), each paired
   with its printable PDF edition on Gumroad (four coloring & puzzle books plus *Read Hangul in 14 Days* and *Speak & Build Korean in 21 Days*).
@@ -15,7 +17,7 @@ A single static page — HTML, CSS and a little JavaScript, no build step — wi
   `https://loaddogg.github.io/hangul-master-14days/` (`/`, `/book2/`, `/write/`, `/listen/`,
   `/read/`, `/book3/`, `/level2-talk/`, `/level2-grammar/`, `/level2-read/`, `/level2-listen/`, `/level2-write/`, `/level2-dialogues/`).
 - **About the Author & Studio** — short bio and studio links
-  (Amazon Author Central, Gumroad, Instagram, Pinterest, email).
+  (Amazon Author Central, Gumroad, TikTok, Pinterest, email).
 - **Language toggle** — EN / 한국어 / ES for the navigation, hero, section headings and key UI copy.
   English is the default and is what the static HTML contains; the other two languages live in the
   `I18N` dictionary in `assets/js/main.js`, keyed by the `data-i18n` attributes in `index.html`.
@@ -24,11 +26,18 @@ A single static page — HTML, CSS and a little JavaScript, no build step — wi
 
 ```
 index.html              the page
-assets/css/style.css    styles (Deep Navy #101E38 · Champagne Gold #E8B954 · Warm Ivory #FFFBF2)
+assets/css/style.css    styles (Deep Navy #101E38 · Champagne Gold #E8B954 · Warm Ivory #FFFBF2 · KORIBON Vermilion #B8322E accents)
 assets/js/main.js       language toggle, catalog filter, mobile nav, scroll reveal
 assets/covers/*.jpg     28 cover thumbnails (back covers, Level 2 Special Edition; the two bundle cards are 640×360), JPEG q82
-assets/logo*.png        official crest (cropped from the studio logo), favicon, touch icon
+assets/logo.png         512px KORIBON emblem (rounded-square navy tile, transparent corners)
+assets/logo-192.png     192px KORIBON emblem (header, connect card, footer)
+assets/favicon.png · favicon.ico · apple-touch-icon.png   KORIBON emblem icons
+assets/og-image.png     1200×630 Open Graph / Twitter card (KORIBON STUDIO — Books by S. C. Shin)
 ```
+
+Logo assets are derived from `downloads/studio-logo/KORIBON-OFFICIAL-LOGO.png` (read-only; the master and
+`OFFICIAL-LOGO.png` are never overwritten) by the local `tools/build_brand_assets.py` script
+(local-only, gitignored — run `python3 tools/build_brand_assets.py` from this folder to rebuild).
 
 ## Local preview
 
@@ -74,8 +83,8 @@ Each book that goes `Live` on Amazon KDP switches its card badge from `COMING SO
 
 - Gumroad store — https://colortheworld.gumroad.com
 - Amazon Author Central — https://www.amazon.com/author/colortheworldstudio
-- Instagram — https://www.instagram.com/colortheworld.kr/
+- TikTok — https://www.tiktok.com/@sungchul.shin2
 - Pinterest — https://kr.pinterest.com/loaddogg/
 - Free Audio Hubs — https://loaddogg.github.io/hangul-master-14days/
 
-© 2026 Color the World Studio · S. C. Shin
+© 2026 KORIBON STUDIO · S. C. Shin
