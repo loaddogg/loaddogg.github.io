@@ -13,7 +13,7 @@
   var I18N = {
     ko: {
       'doc.title': '코리본 스튜디오 — S. C. Shin의 책 · 코리안 마스터 시리즈, 컬러링·퍼즐북',
-      'doc.desc': 'S. C. Shin(코리본 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈(레벨 1·2 세트 번들 포함), 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 12곳.',
+      'doc.desc': 'S. C. Shin(코리본 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈(레벨 1·2 세트 번들 포함), 한국 전래동화 & 설화 시리즈, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 12곳.',
 
       'brand.sub': '코리본 스튜디오 · S. C. Shin의 책',
 
@@ -34,11 +34,11 @@
       'hero.stat2': '검로드에서 판매 중인 도서',
       'hero.stat3': '아마존 KDP 페이퍼백 출간 도서',
       'hero.stat4': '무료 오디오 트랙 · 허브 12곳',
-      'hero.stat5': '스튜디오 카탈로그 도서 — 1종 출간 예정',
+      'hero.stat5': '스튜디오 카탈로그 도서',
 
       'km.eyebrow': '대표 시리즈',
       'km.title': '더 코리안 마스터 시리즈',
-      'km.lead': '파트 1 · 시즌 1(레벨 1)은 기초 6권 세트 — 차례로 이어지는 5권과 Travel & Food 스페셜 에디션입니다. 파트 2 · 시즌 2(레벨 2)는 심화 라인을 완성합니다: 5권과 스페셜 에디션 Beyond the Subtitles: K-Drama Korean. 모든 책은 인쇄용 워크북 PDF이며 권마다 전용 무료 오디오 허브가 있고, 각 파트는 할인된 6권 세트 번들로도 판매합니다. 시리즈 흐름: 파트 1 기초 → 파트 2 심화(완결) → 한국 전래동화 & 설화(1권 출간 예정 — 아래 섹션 참고) → 별도 TOPIK 대비 시리즈.',
+      'km.lead': '파트 1 · 시즌 1(레벨 1)은 기초 6권 세트 — 차례로 이어지는 5권과 Travel & Food 스페셜 에디션입니다. 파트 2 · 시즌 2(레벨 2)는 심화 라인을 완성합니다: 5권과 스페셜 에디션 Beyond the Subtitles: K-Drama Korean. 모든 책은 인쇄용 워크북 PDF이며 권마다 전용 무료 오디오 허브가 있고, 각 파트는 할인된 6권 세트 번들로도 판매합니다. 시리즈 흐름: 파트 1 기초 → 파트 2 심화(완결) → 한국 전래동화 & 설화(1권 검로드 판매 중 — 아래 섹션 참고) → 별도 TOPIK 대비 시리즈.',
 
       'path.read': '읽기', 'path.read.m': '14일 · Book 1',
       'path.speak': '말하기', 'path.speak.m': '21일 · Book 2',
@@ -119,13 +119,13 @@
 
       'ft.eyebrow': '새 시리즈 · 출간 예정',
       'ft.title': '한국 전래동화 & 설화',
-      'ft.lead': '한글을 읽을 수 있는 학습자를 위한, 한국 전래동화·신화·전설 3권 삽화 리더스 시리즈입니다. 모든 이야기는 오리지널 수묵 삽화와 함께 한글·영어 맞보기로 읽도록 엮었습니다. 1권은 완성되어 최종 준비 중이며, 아직 판매 전입니다.',
+      'ft.lead': '한글을 읽을 수 있는 학습자를 위한, 한국 전래동화·신화·전설 3권 삽화 리더스 시리즈입니다. 모든 이야기는 오리지널 수묵 삽화와 함께 한글·영어 맞보기로 읽도록 엮었습니다. 1권은 224쪽 PDF로 검로드에서 지금 만나보실 수 있고, 아마존 KDP 종이책은 출간 예정입니다.',
       'ft.v1.ribbon': '1권',
       'ft.v1.edition': '한국 전래동화 & 설화 · 1권',
-      'ft.v1.sub': '삽화 이야기 25편 · 무료 오디오',
+      'ft.v1.sub': '삽화 이야기 25편 · PDF 판매 중',
       'ft.v1.f1': '224쪽 · 6 × 9 in · 레벨 1(CEFR A1–A2)',
       'ft.v1.f2': '고전 설화 25편 · 오리지널 수묵 삽화 100컷',
-      'ft.v1.f3': '한글–영어 맞보기 · 핵심 어휘 150개 · 출간 시 무료 온라인 오디오',
+      'ft.v1.f3': '한글–영어 맞보기 · 핵심 어휘 150개 · 무료 온라인 오디오 허브 준비 중',
       'ft.v1.notYet': '아직 판매 전 · 출간 예정',
       'ft.v1.storiesBtn': '25편 목록 보기',
       'ft.v2.edition': '한국 전래동화 & 설화 · 2권',
@@ -148,11 +148,13 @@
       'ft.stories.lead': '이야기마다 8쪽 단위로 오리지널 수묵 삽화 4컷, 짧은 문화 노트, 핵심 어휘 6개가 들어갑니다. 읽기 지면은 한글만, 바로 옆 지면에 영어 대역을 두었습니다.',
       'ft.part1': '파트 I · 이야기 01–05',
       'ft.part2': '파트 II · 이야기 06–25',
-      'ft.foot': '1권은 최종 준비 중이며 아직 판매하지 않습니다. 아마존 KDP에 출간되면 구매 링크와 무료 오디오 허브가 이 페이지에 올라갑니다.',
+      'ft.foot': '1권은 224쪽 PDF(검로드 $9.99)로 지금 판매 중입니다. 아마존 KDP 종이책($13.99)과 무료 오디오 허브는 준비 중이며 이 페이지에 올라갑니다.',
       'cat.ft1.kicker': '한국 전래동화 & 설화 · 1권',
       'cat.ft1.meta': '224쪽 · 6 × 9 in · 25편 · 수묵 삽화 100컷',
-      'cat.ft1.price': '아마존 KDP 페이퍼백 $13.99 · 출간 예정',
+      'cat.ft1.price': '검로드 PDF $9.99 · 아마존 KDP 페이퍼백 $13.99 출간 예정',
       'btn.seeSeries': '시리즈 페이지 ↓',
+      'btn.buyPdf999': 'PDF 구매 · $9.99',
+      'btn.buyPdf999Short': 'PDF 구매 · $9.99 ↗',
 
       'offer.gumroad': '검로드 · PDF',
       'offer.kdp': '아마존 KDP · 페이퍼백',
@@ -197,7 +199,7 @@
 
       'catalog.eyebrow': '전체 카탈로그',
       'catalog.title': '스튜디오의 모든 책',
-      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 레벨 1·2 세트 번들, 새 한국 전래동화 & 설화 시리즈(1권 출간 예정), 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 30종.',
+      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 레벨 1·2 세트 번들, 새 한국 전래동화 & 설화 시리즈(1권 검로드 판매 중), 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 30종.',
       'filter.all': '전체',
       'filter.km': '코리안 마스터 시리즈',
       'filter.folktales': '전래동화 · 설화',
@@ -349,11 +351,11 @@
       'hero.stat2': 'Títulos a la venta en Gumroad',
       'hero.stat3': 'Libros a la venta en Amazon KDP',
       'hero.stat4': 'Pistas de audio gratis en 12 centros',
-      'hero.stat5': 'Títulos en el catálogo del estudio — 1 próximamente',
+      'hero.stat5': 'Títulos en el catálogo del estudio',
 
       'km.eyebrow': 'Serie destacada',
       'km.title': 'The Korean Master Series',
-      'km.lead': 'La Parte 1 · Temporada 1 (Nivel 1) es el conjunto de fundamentos de seis volúmenes: cinco libros progresivos y una Edición Especial Travel & Food. La Parte 2 · Temporada 2 (Nivel 2) completa la línea intermedia: cinco libros más la Edición Especial Beyond the Subtitles: K-Drama Korean. Cada volumen es un cuaderno imprimible con su propio centro de audio gratuito en línea, y cada parte se vende también como paquete de 6 libros con descuento. El recorrido: Parte 1 Fundamento → Parte 2 Intermedio (ya completa) → Cuentos y leyendas de Corea (Vol. 1 próximamente — ver la sección siguiente) → una serie aparte de preparación TOPIK.',
+      'km.lead': 'La Parte 1 · Temporada 1 (Nivel 1) es el conjunto de fundamentos de seis volúmenes: cinco libros progresivos y una Edición Especial Travel & Food. La Parte 2 · Temporada 2 (Nivel 2) completa la línea intermedia: cinco libros más la Edición Especial Beyond the Subtitles: K-Drama Korean. Cada volumen es un cuaderno imprimible con su propio centro de audio gratuito en línea, y cada parte se vende también como paquete de 6 libros con descuento. El recorrido: Parte 1 Fundamento → Parte 2 Intermedio (ya completa) → Cuentos y leyendas de Corea (Vol. 1 ya en Gumroad — ver la sección siguiente) → una serie aparte de preparación TOPIK.',
 
       'path.read': 'Leer', 'path.read.m': '14 días · Libro 1',
       'path.speak': 'Hablar', 'path.speak.m': '21 días · Libro 2',
@@ -434,13 +436,13 @@
 
       'ft.eyebrow': 'Nueva serie · Próximamente',
       'ft.title': 'Cuentos y leyendas de Corea',
-      'ft.lead': 'Una serie de tres volúmenes ilustrados de cuentos populares, mitos y leyendas de Corea, escrita para estudiantes que ya leen hangul. Cada cuento se presenta en páginas enfrentadas coreano–inglés con ilustraciones originales a tinta. El Volumen 1 está terminado y en preparación final; aún no está a la venta.',
+      'ft.lead': 'Una serie de tres volúmenes ilustrados de cuentos populares, mitos y leyendas de Corea, escrita para estudiantes que ya leen hangul. Cada cuento se presenta en páginas enfrentadas coreano–inglés con ilustraciones originales a tinta. El Volumen 1 ya está disponible como PDF de 224 páginas en Gumroad; la tapa blanda de Amazon KDP llegará pronto.'
       'ft.v1.ribbon': 'Vol. 1',
       'ft.v1.edition': 'Cuentos y leyendas de Corea · Vol. 1',
-      'ft.v1.sub': '25 historias ilustradas con audio gratis',
+      'ft.v1.sub': '25 historias ilustradas · PDF ya a la venta',
       'ft.v1.f1': '224 páginas · 6 × 9 pulg. · Nivel 1 (MCER A1–A2)',
       'ft.v1.f2': '25 cuentos clásicos · 100 ilustraciones originales a tinta',
-      'ft.v1.f3': 'Páginas enfrentadas coreano–inglés · 150 palabras clave · audio gratuito en línea al salir',
+      'ft.v1.f3': 'Páginas enfrentadas coreano–inglés · 150 palabras clave · centro de audio gratuito próximamente',
       'ft.v1.notYet': 'Aún no a la venta — próximamente',
       'ft.v1.storiesBtn': 'Ver las 25 historias',
       'ft.v2.edition': 'Cuentos y leyendas de Corea · Vol. 2',
@@ -463,11 +465,13 @@
       'ft.stories.lead': 'Cada cuento ocupa una unidad de ocho páginas con cuatro ilustraciones originales a tinta, una breve nota cultural y seis palabras clave. Las páginas de lectura van solo en hangul, con la traducción al inglés en la página enfrentada.',
       'ft.part1': 'Parte I · Historias 01–05',
       'ft.part2': 'Parte II · Historias 06–25',
-      'ft.foot': 'El Volumen 1 está en preparación final y aún no está a la venta. Cuando salga en Amazon KDP, el enlace de compra y el centro de audio gratuito aparecerán en esta página.',
+      'ft.foot': 'El Volumen 1 ya está a la venta como PDF de 224 páginas ($9.99 en Gumroad). La tapa blanda de Amazon KDP ($13.99) y el centro de audio gratuito llegan pronto y aparecerán en esta página.',
       'cat.ft1.kicker': 'Cuentos y leyendas de Corea · Vol. 1',
       'cat.ft1.meta': '224 páginas · 6 × 9 pulg. · 25 historias · 100 ilustraciones a tinta',
-      'cat.ft1.price': 'Tapa blanda en Amazon KDP $13.99 · Próximamente',
+      'cat.ft1.price': 'PDF $9.99 en Gumroad · tapa blanda KDP $13.99 próximamente',
       'btn.seeSeries': 'Ver la serie ↓',
+      'btn.buyPdf999': 'Comprar PDF · $9.99',
+      'btn.buyPdf999Short': 'Comprar PDF · $9.99 ↗',
 
       'offer.gumroad': 'Gumroad · PDF',
       'offer.kdp': 'Amazon KDP · Tapa blanda',
@@ -512,7 +516,7 @@
 
       'catalog.eyebrow': 'Catálogo completo',
       'catalog.title': 'Todos los libros del estudio',
-      'catalog.lead': 'Filtra por serie para explorar los 30 títulos — cuadernos de coreano, paquetes de Nivel 1 y Nivel 2, la nueva serie Cuentos y leyendas de Corea (Vol. 1 próximamente), libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
+      'catalog.lead': 'Filtra por serie para explorar los 30 títulos — cuadernos de coreano, paquetes de Nivel 1 y Nivel 2, la nueva serie Cuentos y leyendas de Corea (Vol. 1 ya en Gumroad), libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
       'filter.all': 'Todos',
       'filter.km': 'Serie Korean Master',
       'filter.folktales': 'Cuentos de Corea',
