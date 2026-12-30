@@ -9,10 +9,11 @@ A single static page — HTML, CSS and a little JavaScript, no build step — wi
 
 - **Hero** — official KORIBON emblem (gold book-K with vermilion ribbon), studio name, tagline and quick links.
 - **The Korean Master Series** — grouped into **Part 1 · Season 1 (Level 1 · 6-Book Set)** (Books 1–5 plus the *Travel & Food* Special Edition) and **Part 2 · Season 2 (Level 2 · 6-Book Set)** (*Real Korean Conversation & Nuance*, *Link & Flow Korean*, *Read Longer Korean Stories*, *Catch Fast Korean*, *Write Natural Korean* — the regular finale — plus the Special Edition *Beyond the Subtitles: K-Drama Korean*). Each group opens with a **6-book bundle card** (Part 1 $34.90 · SAVE 35% · 1,056 pages · 760 tracks / Part 2 $39.90 · SAVE 33% · 1,126 pages · 830 tracks · 32 ink illustrations) and its own bundle cover image. Every book card shows edition colour, price, live/coming-soon status and its **Free Audio Hub** link.
+- **Korean Folktales & Legends** (new series, 2026-12-30) — a three-volume illustrated reader series placed right below The Korean Master Series. **Vol. 1 · *Korean Folktales for Beginners*** (224 pages · 6 × 9 in · 25 stories · 100 original ink illustrations · Level 1) is shown with its cover, a **Coming Soon** badge and a planned $13.99 Amazon KDP paperback price — it is **not yet on sale, so there is no purchase link**. Vol. 2 *Korean Myths, Dokkaebi & Legends* and Vol. 3 *Hidden Stories of Joseon* are marked **Planned** with placeholder covers. A panel below the cards lists the 25 story titles (titles only — no story text).
 - **Live on Amazon KDP** — the six paperbacks now on Amazon (`amazon.com/dp/{ASIN}`), each paired
   with its printable PDF edition on Gumroad (four coloring & puzzle books plus *Read Hangul in 14 Days* and *Speak & Build Korean in 21 Days*).
-- **Complete Catalog** — all 29 titles with category filter tabs
-  (All · Korean Master Series · Coloring Books · Puzzle Books · K-Culture Workbooks).
+- **Complete Catalog** — all 30 titles with category filter tabs
+  (All · Korean Master Series · Korean Folktales · Coloring Books · Puzzle Books · K-Culture Workbooks).
 - **Free Audio Hubs** — the twelve companion hubs hosted at
   `https://loaddogg.github.io/hangul-master-14days/` (`/`, `/book2/`, `/write/`, `/listen/`,
   `/read/`, `/book3/`, `/level2-talk/`, `/level2-grammar/`, `/level2-read/`, `/level2-listen/`, `/level2-write/`, `/level2-dialogues/`).
@@ -28,7 +29,7 @@ A single static page — HTML, CSS and a little JavaScript, no build step — wi
 index.html              the page
 assets/css/style.css    styles (Deep Navy #101E38 · Champagne Gold #E8B954 · Warm Ivory #FFFBF2 · KORIBON Vermilion #B8322E accents)
 assets/js/main.js       language toggle, catalog filter, mobile nav, scroll reveal
-assets/covers/*.jpg     28 cover thumbnails (back covers, Level 2 Special Edition; the two bundle cards are 640×360), JPEG q82
+assets/covers/*.jpg     32 cover thumbnails (back covers, Level 2 Special Edition, Volume 1 of Korean Folktales for Beginners; the two bundle cards are 640×360), JPEG q82
 assets/logo.png         512px KORIBON emblem (rounded-square navy tile, transparent corners)
 assets/logo-192.png     192px KORIBON emblem (header, connect card, footer)
 assets/favicon.png · favicon.ico · apple-touch-icon.png   KORIBON emblem icons
@@ -67,12 +68,13 @@ python3 -m http.server 8000
 | Brain Boost Puzzle Book | 1 | Amazon KDP live · Gumroad PDF live |
 | The Golfer's Complete Large-Print Puzzle Book | 1 | Gumroad live · Amazon KDP coming soon |
 | K-Culture Activity & Korean Tracing Series (Vol. 1–6) | 6 | Gumroad live · Amazon KDP coming soon |
+| Korean Folktales & Legends — Vol. 1 *Korean Folktales for Beginners* | 1 | **Coming Soon** — finished (224 pages · 6 × 9 in · 25 stories · 100 ink illustrations); planned $13.99 Amazon KDP paperback, not yet submitted |
 
 ## Future Categories & Roadmap Expansion
 
 When new tracks launch, add a dedicated catalog filter tab and section (with EN / 한국어 / ES translations) on `loaddogg.github.io`:
 
-- **Korean Folk-Tale & Story Series** — illustrated/graded Korean stories for global learners (after Level 1 & Level 2)
+- **Korean Folktales & Legends** — started 2026-12-30: Vol. 1 is in the catalog as `COMING SOON`; Vol. 2 (*Korean Myths, Dokkaebi & Legends*) and Vol. 3 (*Hidden Stories of Joseon*) are listed as `Planned`. When Vol. 1 goes live, switch its badge to `LIVE`, add the Amazon link and increment the hero KDP count across EN / 한국어 / ES.
 - **TOPIK Preparation Series** — separate independent exam-prep line
 - **Sticker & Play Kits / Goods** — printable activity kits (e.g., Hangul Folk-Art Sticker & Play Book)
 - **Apps & Games** — web/mobile Hangul learning games and apps for global beginners (ages 3–5+)
