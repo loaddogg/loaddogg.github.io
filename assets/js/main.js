@@ -155,6 +155,7 @@
       'btn.seeSeries': '시리즈 페이지 ↓',
       'btn.buyPdf999': 'PDF 구매 · $9.99',
       'btn.buyPdf999Short': 'PDF 구매 · $9.99 ↗',
+      'btn.freeSample': '무료 맛보기 (PDF)',
 
       'offer.gumroad': '검로드 · PDF',
       'offer.kdp': '아마존 KDP · 페이퍼백',
@@ -436,7 +437,7 @@
 
       'ft.eyebrow': 'Nueva serie · Próximamente',
       'ft.title': 'Cuentos y leyendas de Corea',
-      'ft.lead': 'Una serie de tres volúmenes ilustrados de cuentos populares, mitos y leyendas de Corea, escrita para estudiantes que ya leen hangul. Cada cuento se presenta en páginas enfrentadas coreano–inglés con ilustraciones originales a tinta. El Volumen 1 ya está disponible como PDF de 224 páginas en Gumroad; la tapa blanda de Amazon KDP llegará pronto.'
+      'ft.lead': 'Una serie de tres volúmenes ilustrados de cuentos populares, mitos y leyendas de Corea, escrita para estudiantes que ya leen hangul. Cada cuento se presenta en páginas enfrentadas coreano–inglés con ilustraciones originales a tinta. El Volumen 1 ya está disponible como PDF de 224 páginas en Gumroad; la tapa blanda de Amazon KDP llegará pronto.',
       'ft.v1.ribbon': 'Vol. 1',
       'ft.v1.edition': 'Cuentos y leyendas de Corea · Vol. 1',
       'ft.v1.sub': '25 historias ilustradas · PDF ya a la venta',
@@ -472,6 +473,7 @@
       'btn.seeSeries': 'Ver la serie ↓',
       'btn.buyPdf999': 'Comprar PDF · $9.99',
       'btn.buyPdf999Short': 'Comprar PDF · $9.99 ↗',
+      'btn.freeSample': 'Muestra gratis (PDF)',
 
       'offer.gumroad': 'Gumroad · PDF',
       'offer.kdp': 'Amazon KDP · Tapa blanda',
