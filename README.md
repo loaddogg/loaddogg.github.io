@@ -14,9 +14,9 @@ A single static page — HTML, CSS and a little JavaScript, no build step — wi
   with its printable PDF edition on Gumroad (four coloring & puzzle books plus *Read Hangul in 14 Days* and *Speak & Build Korean in 21 Days*).
 - **Complete Catalog** — all 33 titles with category filter tabs
   (All · Korean Master Series · Korean Folktales · Coloring Books · Puzzle Books · K-Culture Workbooks).
-- **Free Audio Hubs** — the twelve companion hubs hosted at
+- **Free Audio Hubs** — the thirteen companion hubs hosted at
   `https://loaddogg.github.io/hangul-master-14days/` (`/`, `/book2/`, `/write/`, `/listen/`,
-  `/read/`, `/book3/`, `/level2-talk/`, `/level2-grammar/`, `/level2-read/`, `/level2-listen/`, `/level2-write/`, `/level2-dialogues/`).
+  `/read/`, `/book3/`, `/level2-talk/`, `/level2-grammar/`, `/level2-read/`, `/level2-listen/`, `/level2-write/`, `/level2-dialogues/` and `/folktales-vol1/` — *Korean Folktales for Beginners*, 25 stories × Track A natural / Track B slow = 50 tracks, added 2027-01-02; 1,640 tracks in total).
 - **About the Author & Studio** — short bio and studio links
   (Amazon Author Central, Gumroad, TikTok, Pinterest, email).
 - **Language toggle** — EN / 한국어 / ES for the navigation, hero, section headings and key UI copy.
@@ -68,7 +68,7 @@ python3 -m http.server 8000
 | Brain Boost Puzzle Book | 1 | Amazon KDP live · Gumroad PDF live |
 | The Golfer's Complete Large-Print Puzzle Book | 1 | Gumroad live · Amazon KDP coming soon |
 | K-Culture Activity & Korean Tracing Series (Vol. 1–6) | 6 | Gumroad live · Amazon KDP coming soon |
-| Korean Folktales & Legends — Vol. 1 *Korean Folktales for Beginners* | 1 | **Gumroad live — $9.99 PDF** (224 pages · 6 × 9 in · 25 stories · 100 ink illustrations, published 2026-12-30) · **Free 11-page sample PDF ($0+)** at `colortheworld.gumroad.com/l/free-korean-folktales-sample`; planned $13.99 Amazon KDP paperback, not yet submitted |
+| Korean Folktales & Legends — Vol. 1 *Korean Folktales for Beginners* | 1 | **Gumroad live — $9.99 PDF** (224 pages · 6 × 9 in · 25 stories · 100 ink illustrations, published 2026-12-30) · **Free 11-page sample PDF ($0+)** at `colortheworld.gumroad.com/l/free-korean-folktales-sample` · **Free audio hub live** — 50 tracks (25 stories × Track A natural / Track B slow) at `https://loaddogg.github.io/hangul-master-14days/folktales-vol1/`; planned $13.99 Amazon KDP paperback, not yet submitted |
 | Korean Folktales & Legends — Vol. 2 *Korean Folk Legends & Spirits* | 1 | **Gumroad live — $9.99 PDF** (224 pages · 6 × 9 in · 25 stories · 100 ink illustrations · Level 2, published 2026-12-31) at `colortheworld.gumroad.com/l/korean-folk-legends-and-spirits`; planned $13.99 Amazon KDP paperback, not yet submitted |
 | Korean Folktales & Legends — Vol. 3 *Hidden Tales of Old Korea* | 1 | **Gumroad live — $9.99 PDF** (224 pages · 6 × 9 in · 25 yadam · 100 ink illustrations · Level 3 CEFR B1–B2, published 2027-01-02) at `colortheworld.gumroad.com/l/hidden-tales-of-old-korea`; planned $13.99 Amazon KDP paperback, not yet submitted |
 | Korean Folktales & Legends — **Complete 3-Volume Bundle** (Vol. 1–3) | 1 | **Gumroad live — $24.90** (was $29.97 · save $5.07 · 672 pages · 75 stories · 300 ink illustrations · 3 PDFs, published 2027-01-02) at `colortheworld.gumroad.com/l/korean-folktales-complete-bundle` (product `phkakm`, 3 files · PDF · 67.5 MB) |
