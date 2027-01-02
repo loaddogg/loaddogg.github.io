@@ -13,7 +13,7 @@
   var I18N = {
     ko: {
       'doc.title': '코리본 스튜디오 — S. C. Shin의 책 · 코리안 마스터 시리즈, 컬러링·퍼즐북',
-      'doc.desc': 'S. C. Shin(코리본 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈(레벨 1·2 세트 번들 포함), 한국 전래동화 & 설화 시리즈, 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 12곳.',
+      'doc.desc': 'S. C. Shin(코리본 스튜디오)의 공식 책 카탈로그 — 더 코리안 마스터 시리즈(레벨 1·2 세트 번들 포함), 한국 전래동화 & 설화 시리즈(3권 완전 번들 포함), 세계 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동 워크북과 무료 오디오 허브 12곳.',
 
       'brand.sub': '코리본 스튜디오 · S. C. Shin의 책',
 
@@ -98,6 +98,12 @@
       'bundle.p2.save': '33% 할인',
       'bundle.p2.note': '레벨 2 6권을 함께 사면 $19.50 절약($59.40 개별 가격 대비 32.8% 할인). 목차·권별 구분 페이지·PDF 북마크가 들어간 인쇄용 PDF 1개(1,134쪽).',
       'bundle.p2.btn': '파트 2 번들 구매 · $39.90',
+      'bundle.ft.badge': '3권 완전 번들',
+      'bundle.ft.title': '한국 전래동화·신화·전설 — 3권 완전 번들',
+      'bundle.ft.facts': '672쪽 · 75편 · 오리지널 수묵 삽화 300컷 · 핵심 어휘 450개 · 레벨 1–3(CEFR A1–B2)',
+      'bundle.ft.save': '17% 할인',
+      'bundle.ft.note': '1·2·3권을 함께 사면 $5.07 절약($29.97 개별 가격 대비 17% 할인). 레벨별 224쪽 인쇄용 6 × 9 in PDF 3개, 한글–영어 맞보기. 무료 온라인 오디오와 아마존 KDP 종이책은 준비 중입니다.',
+      'bundle.ft.btn': '3권 번들 구매 · $24.90',
       'km.l2spec': '레벨 2 · 스페셜 에디션', 'km.l2spec.edition': '딥 스틸 블루 에디션',
       'km.l2spec.f1': '176쪽 · 8.5 × 11 in · 인쇄용 PDF',
       'km.l2spec.f2': '오디오 140트랙 · 잉크 삽화 32컷 · 로마자 0%',
@@ -119,7 +125,7 @@
 
       'ft.eyebrow': '새 시리즈 · 검로드 판매 중',
       'ft.title': '한국 전래동화 & 설화',
-      'ft.lead': '한글을 읽을 수 있는 학습자를 위한, 한국 전래동화·신화·전설 3권 삽화 리더스 시리즈입니다. 모든 이야기는 오리지널 수묵 삽화와 함께 한글·영어 맞보기로 읽도록 엮었습니다. 1·2·3권이 224쪽 PDF로 검로드에서 지금 판매 중이고, 아마존 KDP 종이책은 출간 예정입니다.',
+      'ft.lead': '한글을 읽을 수 있는 학습자를 위한, 한국 전래동화·신화·전설 3권 삽화 리더스 시리즈입니다. 모든 이야기는 오리지널 수묵 삽화와 함께 한글·영어 맞보기로 읽도록 엮었습니다. 1·2·3권이 224쪽 PDF로 검로드에서 지금 판매 중이고, 3권을 한 번에 담은 3권 완전 번들($24.90 · $5.07 할인)도 함께 판매 중입니다. 아마존 KDP 종이책은 출간 예정입니다.',
       'ft.v1.ribbon': '1권',
       'ft.v1.edition': '한국 전래동화 & 설화 · 1권',
       'ft.v1.sub': '삽화 이야기 25편 · PDF 판매 중',
@@ -150,7 +156,7 @@
       'ft.stories.lead': '이야기마다 8쪽 단위로 오리지널 수묵 삽화 4컷, 짧은 문화 노트, 핵심 어휘 6개가 들어갑니다. 읽기 지면은 한글만, 바로 옆 지면에 영어 대역을 두었습니다.',
       'ft.part1': '파트 I · 이야기 01–05',
       'ft.part2': '파트 II · 이야기 06–25',
-      'ft.foot': '1·2·3권이 224쪽 PDF(검로드 $9.99)로 지금 판매 중입니다. 아마존 KDP 종이책($13.99)과 무료 오디오 허브는 준비 중이며 이 페이지에 올라갑니다.',
+      'ft.foot': '1·2·3권이 224쪽 PDF(검로드 $9.99)로 지금 판매 중이고, 3권을 묶은 3권 완전 번들은 $24.90($5.07 할인)입니다. 아마존 KDP 종이책($13.99)과 무료 오디오 허브는 준비 중이며 이 페이지에 올라갑니다.',
       'cat.ft1.kicker': '한국 전래동화 & 설화 · 1권',
       'cat.ft1.meta': '224쪽 · 6 × 9 in · 25편 · 수묵 삽화 100컷',
       'cat.ft1.price': '검로드 PDF $9.99 · 아마존 KDP 페이퍼백 $13.99 출간 예정',
@@ -160,9 +166,14 @@
       'cat.ft3.kicker': '한국 전래동화 & 설화 · 3권',
       'cat.ft3.meta': '224쪽 · 6 × 9 in · 야담 25편 · 수묵 삽화 100컷',
       'cat.ft3.price': '검로드 PDF $9.99 · 아마존 KDP 페이퍼백 $13.99 출간 예정',
+      'cat.ftbundle.kicker': '한국 전래동화 & 설화 · 3권 번들',
+      'cat.ftbundle.title': '3권 완전 번들',
+      'cat.ftbundle.meta': '672쪽 · 75편 · 수묵 삽화 300컷 · PDF 3개',
+      'cat.ftbundle.price': '검로드 $24.90 · 3권 합산 17% 할인',
       'btn.seeSeries': '시리즈 페이지 ↓',
       'btn.buyPdf999': 'PDF 구매 · $9.99',
       'btn.buyPdf999Short': 'PDF 구매 · $9.99 ↗',
+      'btn.buyBundleFtShort': '번들 구매 · $24.90 ↗',
       'btn.freeSample': '무료 맛보기 (PDF)',
 
       'offer.gumroad': '검로드 · PDF',
@@ -208,7 +219,7 @@
 
       'catalog.eyebrow': '전체 카탈로그',
       'catalog.title': '스튜디오의 모든 책',
-      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 레벨 1·2 세트 번들, 새 한국 전래동화 & 설화 시리즈(1·2·3권 검로드 판매 중), 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 32종.',
+      'catalog.lead': '시리즈별로 골라 보세요 — 한국어 학습서, 레벨 1·2 세트 번들, 새 한국 전래동화 & 설화 시리즈(1·2·3권과 3권 완전 번들 검로드 판매 중), 랜드마크 컬러링북, 큰글씨 퍼즐북, K-컬처 활동북까지 총 33종.',
       'filter.all': '전체',
       'filter.km': '코리안 마스터 시리즈',
       'filter.folktales': '전래동화 · 설화',
@@ -339,7 +350,7 @@
 
     es: {
       'doc.title': 'KORIBON STUDIO — Libros de S. C. Shin · The Korean Master Series, libros para colorear y de acertijos',
-      'doc.desc': 'Catálogo oficial de KORIBON STUDIO, de S. C. Shin: The Korean Master Series (con paquetes de Nivel 1 y Nivel 2), libros para colorear de monumentos del mundo, libros de acertijos en letra grande y cuadernos de actividades K-Culture, con 12 centros de audio gratis.',
+      'doc.desc': 'Catálogo oficial de KORIBON STUDIO, de S. C. Shin: The Korean Master Series (con paquetes de Nivel 1 y Nivel 2), la serie Cuentos y leyendas de Corea (3 volúmenes y su paquete completo), libros para colorear de monumentos del mundo, libros de acertijos en letra grande y cuadernos de actividades K-Culture, con 12 centros de audio gratis.',
 
       'brand.sub': 'Libros de S. C. Shin',
 
@@ -424,6 +435,12 @@
       'bundle.p2.save': '33 % de descuento',
       'bundle.p2.note': 'Compra juntos los seis libros de Nivel 2 y ahorra $19.50 (32.8 % menos que el precio individual de $59.40). Un PDF imprimible (1,134 páginas) con página de contenido, portadilla por libro y marcadores PDF.',
       'bundle.p2.btn': 'Comprar el paquete Parte 2 · $39.90',
+      'bundle.ft.badge': 'Paquete completo en 3 volúmenes',
+      'bundle.ft.title': 'Cuentos y leyendas de Corea — Paquete completo de 3 volúmenes',
+      'bundle.ft.facts': '672 páginas · 75 cuentos · 300 ilustraciones originales a tinta · 450 palabras clave · Niveles 1–3 (MCER A1–B2)',
+      'bundle.ft.save': '17 % de descuento',
+      'bundle.ft.note': 'Compra los tres volúmenes juntos y ahorra $5.07 (17 % menos que el precio individual de $29.97). Tres PDF imprimibles de 6 × 9 pulg. — un volumen de 224 páginas por nivel — con la traducción al inglés en la página enfrentada. Audio gratuito en línea y tapas blandas de Amazon KDP próximamente.',
+      'bundle.ft.btn': 'Comprar el paquete de 3 volúmenes · $24.90',
       'km.l2spec': 'Nivel 2 · Edición Especial', 'km.l2spec.edition': 'Edición azul acero profundo',
       'km.l2spec.f1': '176 páginas · 8.5 × 11 pulg. · PDF imprimible',
       'km.l2spec.f2': '140 pistas de audio · 32 ilustraciones a tinta · 0 % de romanización',
@@ -445,7 +462,7 @@
 
       'ft.eyebrow': 'Nueva serie · Ya a la venta en Gumroad',
       'ft.title': 'Cuentos y leyendas de Corea',
-      'ft.lead': 'Una serie de tres volúmenes ilustrados de cuentos populares, mitos y leyendas de Corea, escrita para estudiantes que ya leen hangul. Cada cuento se presenta en páginas enfrentadas coreano–inglés con ilustraciones originales a tinta. Los Volúmenes 1, 2 y 3 ya están disponibles como PDF de 224 páginas en Gumroad; las tapas blandas de Amazon KDP llegarán pronto.',
+      'ft.lead': 'Una serie de tres volúmenes ilustrados de cuentos populares, mitos y leyendas de Corea, escrita para estudiantes que ya leen hangul. Cada cuento se presenta en páginas enfrentadas coreano–inglés con ilustraciones originales a tinta. Los Volúmenes 1, 2 y 3 ya están disponibles como PDF de 224 páginas en Gumroad, y el Paquete completo de 3 volúmenes reúne los tres por $24.90 (ahorras $5.07); las tapas blandas de Amazon KDP llegarán pronto.',
       'ft.v1.ribbon': 'Vol. 1',
       'ft.v1.edition': 'Cuentos y leyendas de Corea · Vol. 1',
       'ft.v1.sub': '25 historias ilustradas · PDF ya a la venta',
@@ -476,7 +493,7 @@
       'ft.stories.lead': 'Cada cuento ocupa una unidad de ocho páginas con cuatro ilustraciones originales a tinta, una breve nota cultural y seis palabras clave. Las páginas de lectura van solo en hangul, con la traducción al inglés en la página enfrentada.',
       'ft.part1': 'Parte I · Historias 01–05',
       'ft.part2': 'Parte II · Historias 06–25',
-      'ft.foot': 'Los Volúmenes 1, 2 y 3 ya están a la venta como PDF de 224 páginas ($9.99 en Gumroad). Las tapas blandas de Amazon KDP ($13.99) y el centro de audio gratuito llegan pronto y aparecerán en esta página.',
+      'ft.foot': 'Los Volúmenes 1, 2 y 3 ya están a la venta como PDF de 224 páginas ($9.99 en Gumroad), y el Paquete completo de 3 volúmenes reúne los tres por $24.90 (ahorras $5.07). Las tapas blandas de Amazon KDP ($13.99) y el centro de audio gratuito llegan pronto y aparecerán en esta página.',
       'cat.ft1.kicker': 'Cuentos y leyendas de Corea · Vol. 1',
       'cat.ft1.meta': '224 páginas · 6 × 9 pulg. · 25 historias · 100 ilustraciones a tinta',
       'cat.ft1.price': 'PDF $9.99 en Gumroad · tapa blanda KDP $13.99 próximamente',
@@ -486,9 +503,14 @@
       'cat.ft3.kicker': 'Cuentos y leyendas de Corea · Vol. 3',
       'cat.ft3.meta': '224 páginas · 6 × 9 pulg. · 25 yadam · 100 ilustraciones a tinta',
       'cat.ft3.price': 'PDF $9.99 en Gumroad · tapa blanda KDP $13.99 próximamente',
+      'cat.ftbundle.kicker': 'Cuentos y leyendas de Corea · Paquete de 3 volúmenes',
+      'cat.ftbundle.title': 'Paquete completo de 3 volúmenes',
+      'cat.ftbundle.meta': '672 páginas · 75 cuentos · 300 ilustraciones a tinta · 3 PDF',
+      'cat.ftbundle.price': '$24.90 en Gumroad · ahorra 17 % en los tres volúmenes',
       'btn.seeSeries': 'Ver la serie ↓',
       'btn.buyPdf999': 'Comprar PDF · $9.99',
       'btn.buyPdf999Short': 'Comprar PDF · $9.99 ↗',
+      'btn.buyBundleFtShort': 'Comprar paquete · $24.90 ↗',
       'btn.freeSample': 'Muestra gratis (PDF)',
 
       'offer.gumroad': 'Gumroad · PDF',
@@ -534,7 +556,7 @@
 
       'catalog.eyebrow': 'Catálogo completo',
       'catalog.title': 'Todos los libros del estudio',
-      'catalog.lead': 'Filtra por serie para explorar los 32 títulos — cuadernos de coreano, paquetes de Nivel 1 y Nivel 2, la serie Cuentos y leyendas de Corea (Vol. 1, 2 y 3 ya en Gumroad), libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
+      'catalog.lead': 'Filtra por serie para explorar los 33 títulos — cuadernos de coreano, paquetes de Nivel 1 y Nivel 2, la serie Cuentos y leyendas de Corea (Vol. 1, 2 y 3 y el paquete de 3 volúmenes ya en Gumroad), libros para colorear de monumentos, acertijos en letra grande y libros de actividades K-Culture.',
       'filter.all': 'Todos',
       'filter.km': 'Serie Korean Master',
       'filter.folktales': 'Cuentos de Corea',
