@@ -1214,6 +1214,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 /* Korean Folktales 3-Volume Bundle — series banner card + catalog card (2027-01-02) */
 .ft-bundle-card { margin-top: 4px; border-color: rgba(184, 50, 46, .55); }
 .ft-bundle-card .bundle-cover { background: #F4EDE0; }
+.ft-bundle-card .bundle-cover img { height: auto; align-self: center; object-fit: contain; }
 .cat-card[data-cat="folktales"].ft-bundle-cat .cat-cover { background: #F4EDE0; padding-top: 0; }
 .cat-card[data-cat="folktales"].ft-bundle-cat .status { top: 10px; left: 10px; font-size: .64rem; padding: 4px 10px; }
 
